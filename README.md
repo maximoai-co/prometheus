@@ -10,6 +10,8 @@ input representations — **raw bytes**, **BPE**, and our **MOIRAI** learned
 byte-chunker — and the first **loss-to-loss transfer** evaluation on African
 languages, including an entirely unseen language.
 
+> **Hugging Face:** [@maximoai](https://huggingface.co/maximoai) · [org: maximoai-co](https://huggingface.co/maximoai-co)
+
 > **Standalone reproducible release:** [github.com/maximoai-co/prometheus](https://github.com/maximoai-co/prometheus)
 
 ---
@@ -125,3 +127,11 @@ Code: MIT. Corpora: Wikipedia is CC-BY-SA; code samples are from our own public
 repository. See `LICENSE` at the repo root.
 
 *Maximo AI Research · Maximo AI Ltd, Lagos, Nigeria · dev@maximoai.co*
+
+## Links
+
+- 🌐 Website: [maximoai.co](https://maximoai.co)
+- 🤗 Hugging Face: [@maximoai](https://huggingface.co/maximoai) · [maximoai-co](https://huggingface.co/maximoai-co)
+- 🐙 GitHub: [maximoai-co](https://github.com/maximoai-co) · [prometheus](https://github.com/maximoai-co/prometheus)
+- 🐦 Twitter/X: [@AskMaximoAI](https://x.com/AskMaximoAI)
+- 💼 LinkedIn: [maximo-ai-co](https://linkedin.com/company/maximo-ai-co)
