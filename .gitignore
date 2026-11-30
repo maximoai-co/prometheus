@@ -2,5 +2,10 @@
 __pycache__/
 *.pyc
 .venv/
-checkpoints/
 *.pt
+checkpoints/
+v1/checkpoints/
+results/bench_H100.json
+PUBLISHING.md
+v1/PUBLISHING.md
+v1/results/main.log

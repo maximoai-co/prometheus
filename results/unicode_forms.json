@@ -1,0 +1,108 @@
+{
+ "prevalence": {
+  "afriberta_yoruba_train": {
+   "lines": 149148,
+   "not_nfc": 0.07337007536138601,
+   "lines_with_tone_marks": 0.6411215705205567,
+   "toned_lines_not_nfc": 0.10990148710547781
+  },
+  "afriberta_yoruba_eval": {
+   "lines": 15000,
+   "not_nfc": 0.07613333333333333,
+   "lines_with_tone_marks": 0.6396666666666667,
+   "toned_lines_not_nfc": 0.11505992704533612
+  },
+  "afriberta_igbo_train": {
+   "lines": 337082,
+   "not_nfc": 0.014865818999531271,
+   "lines_with_tone_marks": 0.17258708563494937,
+   "toned_lines_not_nfc": 0.07491061606160616
+  },
+  "afriberta_igbo_eval": {
+   "lines": 30000,
+   "not_nfc": 0.0144,
+   "lines_with_tone_marks": 0.1717,
+   "toned_lines_not_nfc": 0.0714424383614832
+  },
+  "afriberta_hausa_train": {
+   "lines": 1282997,
+   "not_nfc": 0.00019641511242816625,
+   "lines_with_tone_marks": 0.017658653917351327,
+   "toned_lines_not_nfc": 0.008562853107344632
+  },
+  "afriberta_hausa_eval": {
+   "lines": 100000,
+   "not_nfc": 0.00018,
+   "lines_with_tone_marks": 0.01751,
+   "toned_lines_not_nfc": 0.008566533409480296
+  },
+  "flores_yor_Latn_devtest": {
+   "lines": 1012,
+   "not_nfc": 0.2756916996047431,
+   "lines_with_tone_marks": 0.8320158102766798,
+   "toned_lines_not_nfc": 0.331353919239905
+  },
+  "flores_ibo_Latn_devtest": {
+   "lines": 1012,
+   "not_nfc": 0.05039525691699605,
+   "lines_with_tone_marks": 0.09881422924901186,
+   "toned_lines_not_nfc": 0.51
+  },
+  "flores_hau_Latn_devtest": {
+   "lines": 1012,
+   "not_nfc": 0.0,
+   "lines_with_tone_marks": 0.00691699604743083,
+   "toned_lines_not_nfc": 0.0
+  }
+ },
+ "roundtrip_as_distributed": {
+  "XLM-R/yor_Latn/as_distributed": {
+   "tone_marks": 25530,
+   "tone_marks_kept": 0.9965922444183314,
+   "sentences_losing_a_tone_mark": 74,
+   "sentences": 1012
+  },
+  "XLM-R/yor_Latn/nfd": {
+   "tone_marks": 25530,
+   "tone_marks_kept": 0.8262044653349001,
+   "sentences_losing_a_tone_mark": 813,
+   "sentences": 1012
+  },
+  "XLM-R/ibo_Latn/as_distributed": {
+   "tone_marks": 213,
+   "tone_marks_kept": 0.9859154929577465,
+   "sentences_losing_a_tone_mark": 2,
+   "sentences": 1012
+  },
+  "XLM-R/ibo_Latn/nfd": {
+   "tone_marks": 213,
+   "tone_marks_kept": 0.9577464788732394,
+   "sentences_losing_a_tone_mark": 6,
+   "sentences": 1012
+  },
+  "NLLB-200/yor_Latn/as_distributed": {
+   "tone_marks": 25530,
+   "tone_marks_kept": 0.999960830395613,
+   "sentences_losing_a_tone_mark": 1,
+   "sentences": 1012
+  },
+  "NLLB-200/yor_Latn/nfd": {
+   "tone_marks": 25530,
+   "tone_marks_kept": 0.8295730513121817,
+   "sentences_losing_a_tone_mark": 812,
+   "sentences": 1012
+  },
+  "NLLB-200/ibo_Latn/as_distributed": {
+   "tone_marks": 213,
+   "tone_marks_kept": 1.0,
+   "sentences_losing_a_tone_mark": 0,
+   "sentences": 1012
+  },
+  "NLLB-200/ibo_Latn/nfd": {
+   "tone_marks": 213,
+   "tone_marks_kept": 0.971830985915493,
+   "sentences_losing_a_tone_mark": 4,
+   "sentences": 1012
+  }
+ }
+}

@@ -1,24 +1,42 @@
 cff-version: 1.2.0
-title: "PROMETHEUS: Learned Representation and the ANAMNESIS Transfer Law for African Languages"
+title: "PROMETHEUS: What African Languages Pay for Tokenization, and What Learning to Cut Bytes Changes"
 message: "If you use this work, please cite it as below."
 type: software
+version: "2.0.0"
+date-released: "2026-12-03"
 authors:
-  - name: "Maximo AI Research"
-    affiliation: "Maximo AI Ltd, Lagos, Nigeria"
+  - family-names: "Johnson"
+    given-names: "Daniel Jonah"
+    affiliation: "Maximo AI Research, Maximo AI Ltd, Lagos, Nigeria"
 abstract: >-
-  A controlled, reproducible study of input representation (raw bytes, BPE, and
-  the MOIRAI learned byte-chunker) for language models, with the first
-  loss-to-loss (ANAMNESIS) transfer evaluation on African languages, including an
-  unseen language (Igbo), and the LETHE GAP fairness metric.
+  DELPHI-0 audits 17 tokenizers on the same 1,012 FLORES-200 sentences in all 56
+  African languages in FLORES-200 and in English, including the cost of tone marks
+  and of decomposed Unicode. Byte-level, subword and learned-chunking (MOIRAI)
+  language models trained on identical bytes at three sizes and three seeds test
+  whether learning where to cut text changes what African languages pay.
 license: MIT
 repository-code: "https://github.com/maximoai-co/prometheus"
 keywords:
   - tokenization
+  - tokenization premium
   - byte-level language models
-  - learned chunking
-  - loss-to-loss scaling
+  - dynamic chunking
+  - H-Net
   - African languages
   - Yoruba
-  - Igbo
   - Hausa
-  - fairness
+  - Igbo
+  - Amharic
+  - Unicode normalization
+preferred-citation:
+  type: report
+  title: "PROMETHEUS: What African Languages Pay for Tokenization, and What Learning to Cut Bytes Changes"
+  authors:
+    - family-names: "Johnson"
+      given-names: "Daniel Jonah"
+      affiliation: "Maximo AI Research, Maximo AI Ltd, Lagos, Nigeria"
+  institution:
+    name: "Maximo AI Ltd"
+  year: 2026
+  month: 12
+  url: "https://github.com/maximoai-co/prometheus"

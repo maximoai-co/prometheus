@@ -1,4 +1,9 @@
-torch>=2.1
-tokenizers>=0.15
-numpy>=1.24
-matplotlib>=3.7
+# PROMETHEUS v2: the versions every result was produced with
+torch==2.15.0
+numpy==2.4.6
+tokenizers==0.23.3
+tiktoken==0.14.0
+huggingface_hub==1.19.0
+matplotlib==3.11.2
+Markdown==3.7
+modal==1.6.4

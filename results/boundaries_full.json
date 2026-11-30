@@ -1,0 +1,1418 @@
+{
+ "S-moirai-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6760091154359955,
+   "cuts_inside_utf8_char": 0.00034051916075123764,
+   "bytes_per_chunk": 3.336633916039301,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.49039117580168295,
+   "cuts_inside_utf8_char": 0.054639526950193314,
+   "bytes_per_chunk": 4.587663055494141,
+   "combining_marks_starting_chunk": 0.09767869455297633,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7114191669831624,
+   "cuts_inside_utf8_char": 0.007849094822129383,
+   "bytes_per_chunk": 4.301343393448657,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.37423921672400107,
+   "cuts_inside_utf8_char": 0.013330246096851019,
+   "bytes_per_chunk": 5.098303457106274,
+   "combining_marks_starting_chunk": 0.3125,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5328696242259734,
+   "cuts_inside_utf8_char": 0.0009896230949755422,
+   "bytes_per_chunk": 3.7629690721649482,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.08307198985165087,
+   "cuts_inside_utf8_char": 0.543711899644103,
+   "bytes_per_chunk": 3.8650070976006647,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3635609756097561,
+   "cuts_inside_utf8_char": 0.001024390243902439,
+   "bytes_per_chunk": 3.501333079413445,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6098271806933224,
+   "cuts_inside_utf8_char": 0.0011248593925759281,
+   "bytes_per_chunk": 3.7498753863024623,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.6340924101886684,
+   "cuts_inside_utf8_char": 0.0013783993337736554,
+   "bytes_per_chunk": 3.6489631883006335,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.5542996751416222,
+   "cuts_inside_utf8_char": 0.1758799366391924,
+   "bytes_per_chunk": 4.3393020520193435,
+   "combining_marks_starting_chunk": 0.0034474833371638705,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7251953526629652,
+   "cuts_inside_utf8_char": 0.0053979025293029,
+   "bytes_per_chunk": 3.513755261575466,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6282206816868862,
+   "cuts_inside_utf8_char": 0.09428076256499134,
+   "bytes_per_chunk": 4.4703884585157745,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5920042221929014,
+   "cuts_inside_utf8_char": 0.002295817390157013,
+   "bytes_per_chunk": 3.518443307714058,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.12910414885070876,
+   "cuts_inside_utf8_char": 0.6522065873694576,
+   "bytes_per_chunk": 2.8555751669096767,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4079976664633661,
+   "cuts_inside_utf8_char": 0.0026252287131075815,
+   "bytes_per_chunk": 3.7987551331387692,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5853800319720971,
+   "cuts_inside_utf8_char": 0.002228358281257569,
+   "bytes_per_chunk": 3.557478602165792,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.631921100152799,
+   "cuts_inside_utf8_char": 0.0007223225447978886,
+   "bytes_per_chunk": 3.5333891846607033,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.4603884023776033,
+   "cuts_inside_utf8_char": 0.1652978810290848,
+   "bytes_per_chunk": 3.681852459743601,
+   "combining_marks_starting_chunk": 0.003217651114686279,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7358466055236561,
+   "cuts_inside_utf8_char": 0.0030398295616929512,
+   "bytes_per_chunk": 3.550674734789984,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6380543633762518,
+   "cuts_inside_utf8_char": 0.053942607085752756,
+   "bytes_per_chunk": 4.3449000190959435,
+   "combining_marks_starting_chunk": 0.0625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6175712572405522,
+   "cuts_inside_utf8_char": 0.0009186251243971523,
+   "bytes_per_chunk": 3.4051794910067916,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.008319160234260164,
+   "cuts_inside_utf8_char": 0.6633702988279296,
+   "bytes_per_chunk": 1.704984383233167,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4418441668961029,
+   "cuts_inside_utf8_char": 0.0010011763822491428,
+   "bytes_per_chunk": 3.5908303019945804,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6060381794040182,
+   "cuts_inside_utf8_char": 0.0010012842558934285,
+   "bytes_per_chunk": 3.2047540948689,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-local-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6557051736357193,
+   "cuts_inside_utf8_char": 0.0006236711552090716,
+   "bytes_per_chunk": 3.6035057740539647,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6215119350655588,
+   "cuts_inside_utf8_char": 0.1507132222275587,
+   "bytes_per_chunk": 3.892145369284877,
+   "combining_marks_starting_chunk": 0.018156745575729716,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7311674690046527,
+   "cuts_inside_utf8_char": 0.002205308877712933,
+   "bytes_per_chunk": 3.6720955198868843,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6398998550533667,
+   "cuts_inside_utf8_char": 0.09379364870206879,
+   "bytes_per_chunk": 4.08879932226016,
+   "combining_marks_starting_chunk": 0.125,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5991311014566828,
+   "cuts_inside_utf8_char": 0.0008944543828264759,
+   "bytes_per_chunk": 3.410184862225323,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.30635431701269383,
+   "cuts_inside_utf8_char": 0.34127160356759556,
+   "bytes_per_chunk": 4.055694822888284,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3922006566457463,
+   "cuts_inside_utf8_char": 0.0013177584705067785,
+   "bytes_per_chunk": 3.2127738581507614,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6209424566580598,
+   "cuts_inside_utf8_char": 0.000783843600147547,
+   "bytes_per_chunk": 3.389960346070656,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-local-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.609989582453473,
+   "cuts_inside_utf8_char": 0.002139820367711237,
+   "bytes_per_chunk": 3.579630390143737,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.5056895665198632,
+   "cuts_inside_utf8_char": 0.14750396816525452,
+   "bytes_per_chunk": 3.6292879162202936,
+   "combining_marks_starting_chunk": 0.006205470006894967,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7344503541213107,
+   "cuts_inside_utf8_char": 0.008763469010940557,
+   "bytes_per_chunk": 3.760316396299772,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.5893604463998283,
+   "cuts_inside_utf8_char": 0.07417641377830239,
+   "bytes_per_chunk": 4.160249712673702,
+   "combining_marks_starting_chunk": 0.0625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6140698048334035,
+   "cuts_inside_utf8_char": 0.0038835431765899026,
+   "bytes_per_chunk": 3.303439121515627,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.03218558917337751,
+   "cuts_inside_utf8_char": 0.8370896403460854,
+   "bytes_per_chunk": 1.9498192234468064,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.45117961934972245,
+   "cuts_inside_utf8_char": 0.004113798572561459,
+   "bytes_per_chunk": 3.556189555125725,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5695393380735113,
+   "cuts_inside_utf8_char": 0.003844639507145008,
+   "bytes_per_chunk": 3.405228018558334,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-local-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.6252712260827908,
+   "cuts_inside_utf8_char": 0.000760841998478316,
+   "bytes_per_chunk": 3.582572955199342,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.44322153478779985,
+   "cuts_inside_utf8_char": 0.1515467274503419,
+   "bytes_per_chunk": 3.526437660654728,
+   "combining_marks_starting_chunk": 0.003217651114686279,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.6925162140251317,
+   "cuts_inside_utf8_char": 0.0029387920551276854,
+   "bytes_per_chunk": 3.464451581027668,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.5806459921697918,
+   "cuts_inside_utf8_char": 0.10485781990521327,
+   "bytes_per_chunk": 3.998568989756979,
+   "combining_marks_starting_chunk": 0.375,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5832771059324233,
+   "cuts_inside_utf8_char": 0.0016349198110759328,
+   "bytes_per_chunk": 3.4615851499671235,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.04876419015170429,
+   "cuts_inside_utf8_char": 0.63690100303996,
+   "bytes_per_chunk": 1.6273743749726663,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3862561439302606,
+   "cuts_inside_utf8_char": 0.0016692942594825188,
+   "bytes_per_chunk": 3.3322156773901224,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5494058170835795,
+   "cuts_inside_utf8_char": 0.0015757337010045302,
+   "bytes_per_chunk": 3.221772553050256,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-utf8-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6250718174605346,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.4810830959290717,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6609463238116124,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.4283199060982765,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.810271271029542,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.6638451289285996,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7036797744559631,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.542941897943467,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6013473011160906,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.797841347354402,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.3861950817539142,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.738041679045881,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3892578470240651,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.6219557241005687,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6194087287214777,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.329939801699717,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-utf8-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.6209359195242594,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.534248797102233,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6405194805194805,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.655336810813843,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7946049163573772,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.672191673212883,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7643611501129357,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.7163458691145985,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6974068524115511,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.3896634555855476,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.4426514105346222,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.3186583620256105,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4879853949770563,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.5406095036348755,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6727832338705888,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.4532935506082167,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "S-moirai-utf8-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.5772750726448144,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.4560545584309166,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.5619137220177648,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.468732333701241,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7331385748761591,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.473633368835608,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7259005041608455,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.69355218954441,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.57422393380344,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.470625522959507,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.4687226357267951,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 5.945515551768215,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.38532729683083616,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.5885524678556617,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5677946802696302,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.3495102404274264,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6397750813850251,
+   "cuts_inside_utf8_char": 0.0016277005031074283,
+   "bytes_per_chunk": 3.7572849014311167,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.5427285998037668,
+   "cuts_inside_utf8_char": 0.08359059037499701,
+   "bytes_per_chunk": 3.878957822175488,
+   "combining_marks_starting_chunk": 0.030337853367042058,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7838256917524395,
+   "cuts_inside_utf8_char": 0.0022724234727977545,
+   "bytes_per_chunk": 3.6508734022336187,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6353949957829632,
+   "cuts_inside_utf8_char": 0.07942086027551307,
+   "bytes_per_chunk": 4.354283995844496,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5970422156493681,
+   "cuts_inside_utf8_char": 0.0012368916375369724,
+   "bytes_per_chunk": 3.5833813288653857,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.07178401589180729,
+   "cuts_inside_utf8_char": 0.7242610911571724,
+   "bytes_per_chunk": 2.2175364017401322,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3868786594478062,
+   "cuts_inside_utf8_char": 0.0014699037213062544,
+   "bytes_per_chunk": 3.516484567384704,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5784964995862131,
+   "cuts_inside_utf8_char": 0.0011854436466930596,
+   "bytes_per_chunk": 3.291117089922786,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.6930716481437692,
+   "cuts_inside_utf8_char": 0.0013596594939702057,
+   "bytes_per_chunk": 3.752755453501722,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.4968144076178209,
+   "cuts_inside_utf8_char": 0.21714929732962257,
+   "bytes_per_chunk": 3.7315949196358322,
+   "combining_marks_starting_chunk": 0.03401516892668352,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.832638317866792,
+   "cuts_inside_utf8_char": 0.003905791142957829,
+   "bytes_per_chunk": 4.0000285225328005,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6689759812201197,
+   "cuts_inside_utf8_char": 0.06060519309495863,
+   "bytes_per_chunk": 4.431703720192549,
+   "combining_marks_starting_chunk": 0.0625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.7278872210212222,
+   "cuts_inside_utf8_char": 0.0020400085254087628,
+   "bytes_per_chunk": 4.04354376532451,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.18942073731776637,
+   "cuts_inside_utf8_char": 0.7159711288772568,
+   "bytes_per_chunk": 2.259274250672927,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.5148371967168757,
+   "cuts_inside_utf8_char": 0.00258561077538258,
+   "bytes_per_chunk": 4.292042370655695,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.7329661208782917,
+   "cuts_inside_utf8_char": 0.0021630322694232754,
+   "bytes_per_chunk": 3.6907302475041086,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.656225418586358,
+   "cuts_inside_utf8_char": 0.0012360939431396785,
+   "bytes_per_chunk": 3.571904709867774,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.5213069579765771,
+   "cuts_inside_utf8_char": 0.12688219663418954,
+   "bytes_per_chunk": 3.9854028618073563,
+   "combining_marks_starting_chunk": 0.006894966674327741,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7974239853117089,
+   "cuts_inside_utf8_char": 0.005758477758922858,
+   "bytes_per_chunk": 3.794912731700717,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6560449599955704,
+   "cuts_inside_utf8_char": 0.08014728274411008,
+   "bytes_per_chunk": 4.289665759918123,
+   "combining_marks_starting_chunk": 0.125,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.668909386869235,
+   "cuts_inside_utf8_char": 0.0019262072707542052,
+   "bytes_per_chunk": 3.614608640540826,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.021881862717495353,
+   "cuts_inside_utf8_char": 0.8009910467931753,
+   "bytes_per_chunk": 2.4861752948119773,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.45377997914494267,
+   "cuts_inside_utf8_char": 0.0024765380604796663,
+   "bytes_per_chunk": 3.7361308677098153,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6584295002519134,
+   "cuts_inside_utf8_char": 0.0020153067344833376,
+   "bytes_per_chunk": 3.5245613624118626,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-local-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.735850162675499,
+   "cuts_inside_utf8_char": 0.0006448398159275434,
+   "bytes_per_chunk": 3.722306049822064,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.4935581140350877,
+   "cuts_inside_utf8_char": 0.1113623903508772,
+   "bytes_per_chunk": 3.706680957484816,
+   "combining_marks_starting_chunk": 0.019765571133072857,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.8483387514463607,
+   "cuts_inside_utf8_char": 0.00187338145352361,
+   "bytes_per_chunk": 3.759207634160725,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6480034945269542,
+   "cuts_inside_utf8_char": 0.10275450948147387,
+   "bytes_per_chunk": 3.9891549366327705,
+   "combining_marks_starting_chunk": 0.1875,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.7564060069860534,
+   "cuts_inside_utf8_char": 0.0006374136304530736,
+   "bytes_per_chunk": 3.402470854358796,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.042821482521078626,
+   "cuts_inside_utf8_char": 0.7962310238801813,
+   "bytes_per_chunk": 2.3663843813924896,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.5633748948213876,
+   "cuts_inside_utf8_char": 0.0009434202809862567,
+   "bytes_per_chunk": 3.656350212543814,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.7169683680134366,
+   "cuts_inside_utf8_char": 0.0006065130167024354,
+   "bytes_per_chunk": 3.4292095906646,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-local-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.7054794520547946,
+   "cuts_inside_utf8_char": 0.0011884656283230124,
+   "bytes_per_chunk": 3.9641622703292705,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.48206979542719613,
+   "cuts_inside_utf8_char": 0.19258724428399518,
+   "bytes_per_chunk": 3.9005592368062407,
+   "combining_marks_starting_chunk": 0.006894966674327741,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.8248638077943847,
+   "cuts_inside_utf8_char": 0.004861014108115658,
+   "bytes_per_chunk": 3.8105860935249845,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6923157701294269,
+   "cuts_inside_utf8_char": 0.023155076002205247,
+   "bytes_per_chunk": 4.0735312923604186,
+   "combining_marks_starting_chunk": 0.0625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6503586280036839,
+   "cuts_inside_utf8_char": 0.002288521113002707,
+   "bytes_per_chunk": 3.715573169738592,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.33611992340449853,
+   "cuts_inside_utf8_char": 0.40747091943182145,
+   "bytes_per_chunk": 3.1452117318907953,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4396157740620125,
+   "cuts_inside_utf8_char": 0.002490353301770614,
+   "bytes_per_chunk": 3.9171216277397534,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6846931634450638,
+   "cuts_inside_utf8_char": 0.0023166582205169043,
+   "bytes_per_chunk": 3.544655688270078,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-local-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.6896643738140418,
+   "cuts_inside_utf8_char": 0.0007115749525616698,
+   "bytes_per_chunk": 3.7639912482726854,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.542485914683224,
+   "cuts_inside_utf8_char": 0.08789237668161436,
+   "bytes_per_chunk": 3.730923965567617,
+   "combining_marks_starting_chunk": 0.06136520340151689,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7820772829290716,
+   "cuts_inside_utf8_char": 0.0018117411643817096,
+   "bytes_per_chunk": 3.691621258785438,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6954535011359865,
+   "cuts_inside_utf8_char": 0.02131570214178133,
+   "bytes_per_chunk": 3.9638386301983526,
+   "combining_marks_starting_chunk": 0.5625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6668397818748377,
+   "cuts_inside_utf8_char": 0.0009206581525459739,
+   "bytes_per_chunk": 3.1561253429869263,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.18774424130550046,
+   "cuts_inside_utf8_char": 0.5507432790683974,
+   "bytes_per_chunk": 2.170707993855368,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4876388550143012,
+   "cuts_inside_utf8_char": 0.0010421054965521828,
+   "bytes_per_chunk": 3.1899195384848946,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6314959636730575,
+   "cuts_inside_utf8_char": 0.000651698620921628,
+   "bytes_per_chunk": 3.0974143610013174,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-utf8-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6161457345007997,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.450035622872523,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6300591509076605,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.698955473150848,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.8166633476052972,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.405560951918407,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.746425681143782,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.633877396642518,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6799399521652842,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.3956338377573805,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.3968956994562531,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.328286450962526,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.46501507405950976,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.7566470002298673,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6336874917680116,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.23139040419226,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-utf8-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.6642472888737084,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.6176641487507264,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6187284176315255,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.680143223660098,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.8336732641980983,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.9152684329545773,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7501686266459427,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.536730566553679,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.7198085788735218,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.3450146627565984,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.5721353651296259,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 6.137222023694989,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4847658236626751,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.3227307640175305,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.7022521804477034,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.349435675964471,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "M-moirai-utf8-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.6093060022897018,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.4686156948055396,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.7383481530106821,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.8085278952551995,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7465426986483319,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.558964598401218,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7378754976474846,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.661954103734925,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6502367836087755,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.2285592980469855,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.5427403531720079,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 7.0680638217044445,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.45706128321568273,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.2333260057155417,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6102533650039589,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.2373698252861693,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.6892600987362996,
+   "cuts_inside_utf8_char": 0.0013040643338404696,
+   "bytes_per_chunk": 3.936354056902002,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.43988966878209584,
+   "cuts_inside_utf8_char": 0.190321350884668,
+   "bytes_per_chunk": 3.6402710466875727,
+   "combining_marks_starting_chunk": 0.010572282233969202,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7537895076327672,
+   "cuts_inside_utf8_char": 0.0024457105998709956,
+   "bytes_per_chunk": 3.669693322168725,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6237114849872202,
+   "cuts_inside_utf8_char": 0.07788669494143752,
+   "bytes_per_chunk": 4.350359181666712,
+   "combining_marks_starting_chunk": 0.3125,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5634801511308939,
+   "cuts_inside_utf8_char": 0.0011645359971015994,
+   "bytes_per_chunk": 3.452156368221942,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.025972913655585888,
+   "cuts_inside_utf8_char": 0.8939457202505219,
+   "bytes_per_chunk": 2.364780273902958,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3437396726079006,
+   "cuts_inside_utf8_char": 0.0017405098151534514,
+   "bytes_per_chunk": 3.1701187576782983,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5018535869963743,
+   "cuts_inside_utf8_char": 0.0011814070965902148,
+   "bytes_per_chunk": 3.003073729591633,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.7192185505180962,
+   "cuts_inside_utf8_char": 0.0012766841839612839,
+   "bytes_per_chunk": 3.7690910663322668,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6086566718135179,
+   "cuts_inside_utf8_char": 0.06953230064252627,
+   "bytes_per_chunk": 4.032845828676935,
+   "combining_marks_starting_chunk": 0.08687658009652953,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7378816581234678,
+   "cuts_inside_utf8_char": 0.005209494094049476,
+   "bytes_per_chunk": 3.8001571645350096,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7444295770550934,
+   "cuts_inside_utf8_char": 0.016783989760893594,
+   "bytes_per_chunk": 4.500960831967444,
+   "combining_marks_starting_chunk": 0.0625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5970622197158892,
+   "cuts_inside_utf8_char": 0.00212143183221891,
+   "bytes_per_chunk": 3.578790493372029,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.25667045311119524,
+   "cuts_inside_utf8_char": 0.4001640792629055,
+   "bytes_per_chunk": 2.7825469229043596,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4244626645630189,
+   "cuts_inside_utf8_char": 0.0023278069472105114,
+   "bytes_per_chunk": 3.7075949686168737,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5952625198172153,
+   "cuts_inside_utf8_char": 0.0019350927911964935,
+   "bytes_per_chunk": 3.4273348519362186,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.7007593457943925,
+   "cuts_inside_utf8_char": 0.001314252336448598,
+   "bytes_per_chunk": 3.709316840671811,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.633411203087705,
+   "cuts_inside_utf8_char": 0.09085368950281855,
+   "bytes_per_chunk": 4.109928200049517,
+   "combining_marks_starting_chunk": 0.02551137669501264,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.835678431168561,
+   "cuts_inside_utf8_char": 0.004187365081016412,
+   "bytes_per_chunk": 3.5542742732594976,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.6580170094829226,
+   "cuts_inside_utf8_char": 0.09597043719262016,
+   "bytes_per_chunk": 4.212292719050012,
+   "combining_marks_starting_chunk": 0.5625,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6786669519631967,
+   "cuts_inside_utf8_char": 0.002086230876216968,
+   "bytes_per_chunk": 3.5649025940202104,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.07708779443254818,
+   "cuts_inside_utf8_char": 0.7533904354032833,
+   "bytes_per_chunk": 2.191460541813899,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.48441416230684997,
+   "cuts_inside_utf8_char": 0.0021657135904611267,
+   "bytes_per_chunk": 3.4934327720114955,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6535762066481424,
+   "cuts_inside_utf8_char": 0.0018112586189153032,
+   "bytes_per_chunk": 3.0338959127296192,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-utf8-s0": {
+  "en": {
+   "cuts_at_word_boundary": 0.570403326183099,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.372436740694885,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.6422618212431598,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.530196763365445,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7430259079478332,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.983440322672272,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7439627305571401,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.891315029789325,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.5933521532159858,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.6854604200323102,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.696330629586713,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 8.300468436314967,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.3418957218048495,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.2350327717415213,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5616320052283921,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.431164625664181,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-utf8-s1": {
+  "en": {
+   "cuts_at_word_boundary": 0.6652111030761528,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.5373085871976624,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.768556025949502,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.905292396796785,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7809238689460284,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.8161854744346786,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7507986266606956,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.616149320348955,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6202732079117576,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.5767331260289006,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.6441913697120412,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 6.134523973073224,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.4152085816448153,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.4239024163136085,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.5869427275504688,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.454165614453959,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ },
+ "L-moirai-utf8-s2": {
+  "en": {
+   "cuts_at_word_boundary": 0.555380826632644,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.7667021981504423,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "yo": {
+   "cuts_at_word_boundary": 0.7392761200496837,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.659387543155472,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 4351
+  },
+  "ha": {
+   "cuts_at_word_boundary": 0.7672724273499574,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.751665284502822,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "ig": {
+   "cuts_at_word_boundary": 0.7473030119962026,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 4.452766361933518,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 16
+  },
+  "sw": {
+   "cuts_at_word_boundary": 0.6328418856217225,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.656808527690951,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "am": {
+   "cuts_at_word_boundary": 0.6238661495560756,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 6.932219703791102,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "zu": {
+   "cuts_at_word_boundary": 0.44944141335411797,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.7238341181831993,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "so": {
+   "cuts_at_word_boundary": 0.6340629599734106,
+   "cuts_inside_utf8_char": 0.0,
+   "bytes_per_chunk": 3.48852306978901,
+   "combining_marks_starting_chunk": 0.0,
+   "combining_mark_chars": 0
+  },
+  "n_sentences": 1008
+ }
+}
