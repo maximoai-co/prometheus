@@ -388,3 +388,5 @@ python research/prometheus/code/analyze.py --results research/prometheus/results
 ```
 
 All corpora are public (Wikipedia CC-BY-SA + our repo). Code is MIT-licensed.
+A standalone, reproducible release with code, data, configs, figures and results
+is at **https://github.com/maximoai-co/prometheus**.

@@ -721,6 +721,21 @@ spreads across seeds; do not expect identical numbers on different hardware. The
 BYTE anchors (English ≈ 2.70, unseen-Igbo ≈ 4.51) are the most stable reference
 points; we report mean ± std over two seeds throughout.
 
+### 13.7 Open-source release
+
+Every artifact needed to verify this report is released as a standalone,
+public repository:
+
+> **https://github.com/maximoai-co/prometheus**
+
+The repository contains the corpus builder, the three-representation trainer, the
+analysis and summary scripts, the exact configs used, the open corpora, the
+generated figures and result JSON, and both the paper and this report. A reviewer
+can clone it, run the three commands in §13.2–13.4, and reproduce every number in
+§9 in minutes on a laptop. We will also mirror the paper and technical report to
+Maximo AI's Hugging Face organization as it comes online, so the findings are
+citable and discoverable beyond GitHub.
+
 ---
 
 ## 14. Glossary of PROMETHEUS Terms

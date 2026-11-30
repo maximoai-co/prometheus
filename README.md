@@ -10,6 +10,8 @@ input representations — **raw bytes**, **BPE**, and our **MOIRAI** learned
 byte-chunker — and the first **loss-to-loss transfer** evaluation on African
 languages, including an entirely unseen language.
 
+> **Standalone reproducible release:** [github.com/maximoai-co/prometheus](https://github.com/maximoai-co/prometheus)
+
 ---
 
 ## The naming architecture
