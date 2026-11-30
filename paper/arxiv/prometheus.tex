@@ -1,0 +1,222 @@
+\documentclass[11pt]{article}
+
+% ---- PROMETHEUS: arXiv submission source (Maximo AI Research) ----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{authblk}
+
+\title{\textbf{PROMETHEUS}: Learned Representation and the ANAMNESIS \\
+Transfer Law for African Languages}
+\author[1]{Maximo AI Research}
+\affil[1]{Maximo AI Ltd, Lagos, Nigeria \quad \texttt{dev@maximoai.co}}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Modern language models read text through \emph{tokens} produced by a frozen,
+pre-trained tokenizer. Tokenization compresses text efficiently for English but
+bakes English-centric statistics into the model's most basic interface with
+language. For African languages the cost is measurable: the same meaning can take
+substantially more tokens than in English, raising compute, latency and
+context-window cost, and correlating with lower downstream accuracy. Recent work
+showed that a model can \emph{learn} where to place boundaries---grouping raw
+bytes into variable-length chunks end-to-end---and that such representations
+transfer better from pre-training to downstream tasks (the \emph{loss-to-loss}
+view). That analysis has never been run on African languages.
+
+We introduce \textbf{PROMETHEUS}, Maximo AI's research program on learned,
+equitable representation, and report three contributions. (1) \textbf{ANAMNESIS},
+a loss-to-loss transfer evaluation of three input representations---raw
+\textbf{bytes}, \textbf{BPE}, and our \textbf{MOIRAI} learned chunker---at a
+matched training budget, on English, Yor\`ub\'a, Hausa, and an entirely
+\textbf{unseen} language, Igbo. (2) \textbf{The LETHE GAP}, a named metric for the
+token-cost premium a language pays relative to English. (3) \textbf{MOIRAI}, an
+independent, minimal, reproducible implementation of learned dynamic byte
+chunking, released with all code, data and configs.
+
+At a matched budget we find a clear dissociation: standard BPE reaches the lowest
+loss on every trained domain (English $2.20$ vs $2.70$ bits/byte for raw bytes)
+but is \emph{worse than raw bytes} on the unseen language Igbo ($4.76$ vs
+$4.51$). MOIRAI avoids the trade-off, matching BPE-style compression
+($5.2$ bytes/position) and beating raw bytes on English ($2.63$) while retaining
+raw-byte-grade transfer to Igbo ($4.52$). This is the African-language instance of
+the loss-to-loss result: the representation that compresses best on the training
+distribution is not the one that transfers best to an unseen language, and a
+learned chunker can have both.
+\end{abstract}
+
+\section{Introduction}
+The dominant pipeline is \texttt{text}$\to$\texttt{tokenizer}$\to$\texttt{tokens}
+$\to$\texttt{model}. The tokenizer is trained once, separately, then frozen;
+almost every modern LLM inherits this design. Tokenization compresses, so the
+expensive Transformer runs over fewer positions, and a fixed vocabulary lets rare
+words be composed from sub-units.
+
+The cost is that segmentation is decided \emph{before} the model learns anything,
+by an algorithm (usually byte-pair encoding) that optimizes compression of a
+training corpus rather than generalization. Cartesia's H-Net showed this can be
+replaced by a \emph{learned} segmentation inside the model, and their follow-up
+showed that two models can reach the same validation loss yet differ by
+$2$--$4\times$ in how well that loss transfers downstream---a gap explained by the
+input representation. That result was established on English and code. It matters
+most for languages tokenizers serve badly: under frontier tokenizers, African
+languages are systematically over-segmented, and higher token fertility is
+associated with lower accuracy.
+
+PROMETHEUS asks: \emph{at a fixed training budget, which input representation
+transfers best to an African language the model has never seen?} We answer it
+with a controlled, reproducible experiment and name the pieces so the community
+can build on them.
+
+\paragraph{Contributions.}
+(1) A controlled representation study on four distributions (English, code,
+Yor\`ub\'a, Hausa) plus one \textbf{unseen} language (Igbo), across three
+representations (byte, BPE, MOIRAI), at matched bytes-seen, two seeds.
+(2) \textbf{ANAMNESIS}, a loss-to-loss transfer protocol for African languages,
+and the finding that compression and transfer dissociate.
+(3) \textbf{The LETHE GAP}, a fairness metric with measured values.
+(4) \textbf{MOIRAI}, an open, minimal implementation of learned dynamic byte
+chunking, with all corpora and configs.
+
+\section{The PROMETHEUS framework}
+Each part is named after a Greek figure bound to a scientific function:
+\textbf{PROMETHEUS} (the program), \textbf{MOIRAI} (the mechanism: the Fates who
+cut the thread---learned chunk boundaries), \textbf{ANAMNESIS} (the transfer law:
+recollection of learned meaning), \textbf{DELPHI} (the future benchmark), and the
+\textbf{LETHE GAP} (the fairness metric: what a language pays under a tokenizer
+built for another language).
+
+\subsection{MOIRAI: learned dynamic byte chunking}
+MOIRAI replaces the fixed tokenizer with a learned, causal boundary predictor. For
+bytes $x_1,\dots,x_T$: a causal convolutional encoder produces per-byte features
+$h_t$ (byte $t$ never sees $t{+}1$); adjacent features are compared by cosine
+dissimilarity to give a boundary probability $p_t=\tfrac12(1-\cos(q_t,k_{t-1}))$;
+a boundary is placed when $p_t\ge 0.5$, with byte $1$ always a boundary; bytes are
+grouped into chunks and each chunk becomes one position of the main Transformer,
+represented by the mean of its encoder features; and each byte is predicted from
+the latent of the \emph{previous} chunk plus a causal local byte context, which
+leaks no future information. Training minimizes next-byte cross-entropy plus a
+compression-ratio penalty
+\begin{equation}
+\mathcal{L}=\mathcal{L}_{\text{nextbyte}}+\alpha\,\mathcal{L}_{\text{ratio}},
+\qquad
+\mathcal{L}_{\text{ratio}}=\frac{N}{N-1}\big[(N-1)FG+(1-F)(1-G)\big],
+\end{equation}
+with $F$ the kept fraction, $G$ the mean boundary probability, target ratio
+$N=4$, and $\alpha=0.03$; $\mathcal{L}_{\text{ratio}}$ is minimized at
+$F=G=1/N$.
+
+\subsection{ANAMNESIS: the transfer protocol}
+We train each representation on the same byte stream for the same number of bytes,
+then measure bits-per-byte on held-out English, Yor\`ub\'a, Hausa, code, and
+\textbf{Igbo}---a language absent from training. A representation with better
+ANAMNESIS transfers more of what it learned to the unseen language at equal cost.
+
+\subsection{The LETHE GAP}
+For a tokenizer $T$ and language $\ell$, let $\varphi(\ell)=\text{bytes}(\ell)/\text{tokens}_T(\ell)$.
+The LETHE GAP is $\Lambda(\ell)=\varphi(\text{en})/\varphi(\ell)\ge 1$: the factor
+by which $\ell$ costs more tokens per byte than English.
+
+\section{Experimental setup}
+\paragraph{Data.} Open corpora: English, Yor\`ub\'a, Hausa, Igbo from Wikipedia
+(CC-BY-SA), plus source code from our public repository. Train: en $1.45$M,
+yo $2.19$M, ha $0.68$M, code $0.12$M chars. Held-out eval: en $0.18$M, yo
+$0.40$M, ha $0.09$M, code $0.01$M, and \textbf{ig $0.02$M (never trained on)}.
+Splits are disjoint.
+
+\paragraph{Representations.} (i) \textbf{BYTE}: one position per raw byte.
+(ii) \textbf{BPE}: a $2{,}048$-token byte-level BPE learned on the training mix.
+(iii) \textbf{MOIRAI}: as above, target ratio $4$.
+
+\paragraph{Matched budget.} BYTE $3.36$M, BPE $4.28$M, MOIRAI $5.43$M parameters;
+identical main-network depth/width, optimizer (AdamW, lr $6\times10^{-4}$, weight
+decay $0.01$, grad-clip $1.0$), and bytes seen (batch $16$ $\times$ context $512$
+$\times$ $3{,}000$ steps $\approx 24.6$M bytes per run), two seeds.
+
+\paragraph{Metric.} Bits per byte (bpb), representation-agnostic.
+
+\section{Results}
+\paragraph{Compression.} MOIRAI packs $5.18$ bytes into each main-network
+position, versus $1.00$ (BYTE) and $2.27$ (BPE)---about $5\times$ fewer expensive
+steps per byte than the pure byte model, with compression learned and
+input-dependent rather than fixed.
+
+\paragraph{The LETHE GAP.} Our tokenizer was trained on English + Yor\`ub\'a +
+Hausa + code. Languages in its fitting distribution sit at parity or better
+(Yor\`ub\'a $0.96\times$, Hausa $1.07\times$); the unseen language Igbo pays
+$\mathbf{1.34\times}$ tokens per byte, and code $1.37\times$. The tax falls
+precisely on the distribution the tokenizer was not built for.
+
+\paragraph{ANAMNESIS.} Table~\ref{tab:bpb} gives final bits-per-byte. BPE is best
+on every trained domain (English $2.20$, Yor\`ub\'a $2.12$, Hausa $2.21$, code
+$1.89$) but \emph{worst on the unseen language} (Igbo $4.76$, worse than raw bytes'
+$4.51$). MOIRAI beats BYTE on English ($2.63$ vs $2.70$) and matches BYTE's
+transfer to Igbo ($4.52$ vs $4.51$): tokenization-grade efficiency on the training
+distribution and byte-grade transfer to a language it never saw, at once.
+
+\begin{table}[t]
+\centering
+\caption{Final bits/byte (mean over two seeds; lower is better).}
+\label{tab:bpb}
+\begin{tabular}{lccccc}
+\toprule
+Representation & en & yo & ha & code & \textbf{ig (UNSEEN)} \\
+\midrule
+BYTE   & $2.699$ & $2.477$ & $2.720$ & $3.043$ & $\mathbf{4.510}$ \\
+BPE    & $\mathbf{2.196}$ & $\mathbf{2.116}$ & $\mathbf{2.211}$ & $\mathbf{1.893}$ & $4.756$ \\
+MOIRAI & $2.630$ & $2.416$ & $2.631$ & $2.819$ & $\mathbf{4.516}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\linewidth]{fig3_loss_to_loss.png}
+\caption{ANAMNESIS loss-to-loss: English bpb (x) vs unseen-language Igbo bpb (y).
+BPE sits top-left (best English, worst Igbo); BYTE and MOIRAI sit bottom-right
+(better transfer).}
+\label{fig:l2l}
+\end{figure}
+
+\section{Limitations}
+Models are $3.4$--$5.4$M parameters trained on $\sim$25M bytes on a single laptop:
+effects are directional, not absolute. Data is Wikipedia plus our code; Igbo eval
+is small. We use one mechanism (MOIRAI) without a hyperparameter sweep, measure
+bpb rather than task accuracy, and report two seeds. We state these plainly: the
+point is a credible, open, reproducible foundation.
+
+\section{Future work: DELPHI}
+DELPHI will measure representation quality by transfer \emph{and} fairness
+together---bits-per-byte and downstream accuracy per African language, plus the
+LETHE GAP---at scales from laptop to cluster.
+
+\section*{Reproducibility}
+Code, data, configs, figures and results:
+\url{https://github.com/maximoai-co/prometheus}.
+
+\begin{thebibliography}{99}
+\bibitem{hnet} S.~Hwang, B.~Wang, A.~Gu. Dynamic Chunking for End-to-End Hierarchical Sequence Modeling. ICLR 2026. arXiv:2507.07955.
+\bibitem{cartesia} Cartesia Research. From Tokens to Bytes I \& II. Technical blog, Oct 2026.
+\bibitem{blt} A.~Pagnoni et al. Byte Latent Transformer: Patches Scale Better Than Tokens. ACL 2025. arXiv:2412.09871.
+\bibitem{megabyte} L.~Yu et al. MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers. NeurIPS 2023. arXiv:2305.07185.
+\bibitem{spacebyte} K.~Slagle. SpaceByte: Towards Deleting Tokenization from Large Language Modeling. NeurIPS 2024. arXiv:2404.14408.
+\bibitem{charformer} Y.~Tay et al. Charformer: Fast Character Transformers via Gradient-based Subword Tokenization. ICLR 2022. arXiv:2106.12672.
+\bibitem{canine} J.~Clark et al. CANINE: Pre-training an Efficient Tokenization-Free Encoder. TACL 2022. arXiv:2103.06874.
+\bibitem{byt5} L.~Xue et al. ByT5: Towards a Token-Free Future. TACL 2022. arXiv:2105.13626.
+\bibitem{tokfallshort} Y.~Chai et al. Tokenization Falling Short: On Subword Robustness in LLMs. EMNLP Findings 2024. arXiv:2406.11687.
+\bibitem{computetok} T.~Limisiewicz et al. Compute Optimal Tokenization. 2026. arXiv:2605.01188.
+\bibitem{petrov} A.~Petrov et al. Language Model Tokenizers Introduce Unfairness Between Languages. NeurIPS 2023. arXiv:2305.15425.
+\bibitem{tokentax} The Token Tax. 2025. arXiv:2509.05486.
+\bibitem{africantax} The African Language Tax. 2026. arXiv:2606.24460.
+\bibitem{inkubalm} A.~Tonja et al. InkubaLM: A small language model for low-resource African languages. 2024. arXiv:2408.17024.
+\end{thebibliography}
+
+\end{document}
