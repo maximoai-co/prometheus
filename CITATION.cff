@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "PROMETHEUS: Learned Representation and the ANAMNESIS Transfer Law for African Languages"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - name: "Maximo AI Research"
+    affiliation: "Maximo AI Ltd, Lagos, Nigeria"
+abstract: >-
+  A controlled, reproducible study of input representation (raw bytes, BPE, and
+  the MOIRAI learned byte-chunker) for language models, with the first
+  loss-to-loss (ANAMNESIS) transfer evaluation on African languages, including an
+  unseen language (Igbo), and the LETHE GAP fairness metric.
+license: MIT
+repository-code: "https://github.com/maximoai-co/prometheus"
+keywords:
+  - tokenization
+  - byte-level language models
+  - learned chunking
+  - loss-to-loss scaling
+  - African languages
+  - Yoruba
+  - Igbo
+  - Hausa
+  - fairness

@@ -1,0 +1,1 @@
+{"name":"smoke","d":128,"heads":4,"layers":2,"ctx":192,"steps":40,"batch":8,"lr":0.0003,"vocab":512,"target_ratio":4.0,"kinds":["byte","bpe","moirai"],"seeds":[0]}

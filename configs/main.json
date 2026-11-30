@@ -1,0 +1,8 @@
+{
+  "name": "main",
+  "d": 256, "heads": 4, "layers": 4, "ctx": 512,
+  "steps": 3000, "batch": 16, "lr": 0.0006,
+  "vocab": 2048, "target_ratio": 4.0,
+  "eval_points": 8,
+  "kinds": ["byte", "bpe", "moirai"], "seeds": [0, 1]
+}

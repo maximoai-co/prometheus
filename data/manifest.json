@@ -1,0 +1,18 @@
+{
+  "en": {
+    "train_chars": 1450525,
+    "eval_chars": 181944
+  },
+  "code": {
+    "train_chars": 122358,
+    "eval_chars": 10135
+  },
+  "yo": {
+    "train_chars": 2193807,
+    "eval_chars": 330150
+  },
+  "ha": {
+    "train_chars": 674786,
+    "eval_chars": 91943
+  }
+}

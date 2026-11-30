@@ -1,0 +1,70 @@
+device: mps
+BPE vocab 2048
+fertility (bytes/token): {'code': 1.87, 'en': 2.55, 'ha': 2.39, 'yo': 2.65, 'ig': 1.9}
+=== train byte seed 0 ===
+  [byte s0] step 0/3000 loss 5.690 ckpt {"code": 7.1158, "en": 6.4928, "ha": 6.2568, "ig": 6.4965, "yo": 6.6179} (0s)
+  [byte s0] step 375/3000 loss 2.464 ckpt {"code": 4.3426, "en": 3.7206, "ha": 3.423, "ig": 4.6236, "yo": 3.4105} (21s)
+  [byte s0] step 750/3000 loss 2.483 ckpt {"code": 4.1949, "en": 3.6652, "ha": 3.3812, "ig": 4.5173, "yo": 3.3192} (42s)
+  [byte s0] step 1125/3000 loss 2.400 ckpt {"code": 4.127, "en": 3.6127, "ha": 3.3328, "ig": 4.4957, "yo": 3.2292} (63s)
+  [byte s0] step 1500/3000 loss 2.321 ckpt {"code": 3.9808, "en": 3.4913, "ha": 3.2716, "ig": 4.4007, "yo": 3.0677} (85s)
+  [byte s0] step 1875/3000 loss 2.168 ckpt {"code": 3.8058, "en": 3.2258, "ha": 3.1304, "ig": 4.4514, "yo": 2.8596} (113s)
+  [byte s0] step 2250/3000 loss 1.848 ckpt {"code": 3.5864, "en": 3.0065, "ha": 2.9779, "ig": 4.4779, "yo": 2.6668} (181s)
+  [byte s0] step 2625/3000 loss 1.762 ckpt {"code": 3.2694, "en": 2.8257, "ha": 2.8271, "ig": 4.4176, "yo": 2.5725} (257s)
+  [byte s0] step 2999/3000 loss 1.820 ckpt {"code": 3.044, "en": 2.7127, "ha": 2.7331, "ig": 4.4409, "yo": 2.4969} (305s)
+  -> {"code": 3.0494, "en": 2.7089, "ha": 2.7218, "ig": 4.44, "yo": 2.4892} bpp 1.0
+=== train byte seed 1 ===
+  [byte s1] step 0/3000 loss 5.668 ckpt {"code": 7.1638, "en": 6.4095, "ha": 6.2989, "ig": 6.6409, "yo": 6.6345} (1s)
+  [byte s1] step 375/3000 loss 2.325 ckpt {"code": 4.3837, "en": 3.713, "ha": 3.4272, "ig": 4.5611, "yo": 3.4103} (44s)
+  [byte s1] step 750/3000 loss 2.357 ckpt {"code": 4.2994, "en": 3.6895, "ha": 3.3816, "ig": 4.54, "yo": 3.311} (83s)
+  [byte s1] step 1125/3000 loss 2.405 ckpt {"code": 4.1346, "en": 3.6156, "ha": 3.3059, "ig": 4.5083, "yo": 3.2085} (123s)
+  [byte s1] step 1500/3000 loss 2.285 ckpt {"code": 4.0245, "en": 3.4754, "ha": 3.2426, "ig": 4.3921, "yo": 3.0725} (162s)
+  [byte s1] step 1875/3000 loss 2.074 ckpt {"code": 3.7758, "en": 3.1534, "ha": 3.0772, "ig": 4.3798, "yo": 2.7898} (200s)
+  [byte s1] step 2250/3000 loss 1.994 ckpt {"code": 3.4668, "en": 2.9086, "ha": 2.9128, "ig": 4.5051, "yo": 2.6353} (241s)
+  [byte s1] step 2625/3000 loss 1.744 ckpt {"code": 3.2683, "en": 2.8018, "ha": 2.8126, "ig": 4.5847, "yo": 2.5321} (281s)
+  [byte s1] step 2999/3000 loss 1.651 ckpt {"code": 3.0364, "en": 2.6876, "ha": 2.7357, "ig": 4.5785, "yo": 2.4798} (321s)
+  -> {"code": 3.0375, "en": 2.6886, "ha": 2.7189, "ig": 4.5809, "yo": 2.4657} bpp 1.0
+=== train bpe seed 0 ===
+  [bpe s0] step 0/3000 loss 7.792 ckpt {"code": 5.7821, "en": 4.279, "ha": 4.5897, "ig": 5.7931, "yo": 4.0754} (0s)
+  [bpe s0] step 375/3000 loss 4.509 ckpt {"code": 3.0629, "en": 2.5824, "ha": 2.6178, "ig": 4.8042, "yo": 2.5475} (45s)
+  [bpe s0] step 750/3000 loss 3.816 ckpt {"code": 2.7181, "en": 2.4718, "ha": 2.4666, "ig": 4.5916, "yo": 2.4316} (90s)
+  [bpe s0] step 1125/3000 loss 3.776 ckpt {"code": 2.5264, "en": 2.4166, "ha": 2.3758, "ig": 4.6042, "yo": 2.3517} (135s)
+  [bpe s0] step 1500/3000 loss 3.901 ckpt {"code": 2.3482, "en": 2.343, "ha": 2.336, "ig": 4.6178, "yo": 2.3004} (183s)
+  [bpe s0] step 1875/3000 loss 3.634 ckpt {"code": 2.2366, "en": 2.3161, "ha": 2.2609, "ig": 4.6254, "yo": 2.2525} (232s)
+  [bpe s0] step 2250/3000 loss 3.419 ckpt {"code": 2.0529, "en": 2.2857, "ha": 2.2422, "ig": 4.7116, "yo": 2.2276} (285s)
+  [bpe s0] step 2625/3000 loss 3.504 ckpt {"code": 2.0052, "en": 2.2475, "ha": 2.1945, "ig": 4.8026, "yo": 2.1909} (334s)
+  [bpe s0] step 2999/3000 loss 3.072 ckpt {"code": 1.8687, "en": 2.2301, "ha": 2.1712, "ig": 4.8134, "yo": 2.2013} (374s)
+  -> {"code": 1.8862, "en": 2.2039, "ha": 2.2077, "ig": 4.7064, "yo": 2.1178} bpp 2.27
+=== train bpe seed 1 ===
+  [bpe s1] step 0/3000 loss 7.752 ckpt {"code": 5.8355, "en": 4.2671, "ha": 4.53, "ig": 5.7578, "yo": 4.1416} (0s)
+  [bpe s1] step 375/3000 loss 4.403 ckpt {"code": 3.0448, "en": 2.5794, "ha": 2.6245, "ig": 4.835, "yo": 2.5466} (40s)
+  [bpe s1] step 750/3000 loss 4.130 ckpt {"code": 2.7363, "en": 2.4747, "ha": 2.45, "ig": 4.6642, "yo": 2.4521} (81s)
+  [bpe s1] step 1125/3000 loss 3.527 ckpt {"code": 2.5517, "en": 2.423, "ha": 2.3765, "ig": 4.6278, "yo": 2.3662} (123s)
+  [bpe s1] step 1500/3000 loss 3.802 ckpt {"code": 2.3798, "en": 2.3651, "ha": 2.3265, "ig": 4.7618, "yo": 2.3242} (165s)
+  [bpe s1] step 1875/3000 loss 3.665 ckpt {"code": 2.2343, "en": 2.3245, "ha": 2.2866, "ig": 4.8043, "yo": 2.2697} (206s)
+  [bpe s1] step 2250/3000 loss 3.513 ckpt {"code": 2.0836, "en": 2.2674, "ha": 2.243, "ig": 4.8205, "yo": 2.2415} (248s)
+  [bpe s1] step 2625/3000 loss 3.453 ckpt {"code": 1.9976, "en": 2.2278, "ha": 2.1968, "ig": 4.7741, "yo": 2.2114} (288s)
+  [bpe s1] step 2999/3000 loss 3.254 ckpt {"code": 1.8726, "en": 2.2123, "ha": 2.1641, "ig": 4.937, "yo": 2.2} (330s)
+  -> {"code": 1.9003, "en": 2.1874, "ha": 2.2141, "ig": 4.8051, "yo": 2.1138} bpp 2.27
+=== train moirai seed 0 ===
+  [moirai s0] step 0/3000 loss 5.740 ckpt {"code": 7.3787, "en": 6.8507, "ha": 6.607, "ig": 6.9472, "yo": 6.9359} (1s)
+  [moirai s0] step 375/3000 loss 2.504 ckpt {"code": 4.3987, "en": 3.7422, "ha": 3.4351, "ig": 4.6105, "yo": 3.4549} (35s)
+  [moirai s0] step 750/3000 loss 2.488 ckpt {"code": 4.1995, "en": 3.641, "ha": 3.3499, "ig": 4.4875, "yo": 3.2699} (70s)
+  [moirai s0] step 1125/3000 loss 2.266 ckpt {"code": 3.9487, "en": 3.3588, "ha": 3.1975, "ig": 4.4434, "yo": 2.9838} (105s)
+  [moirai s0] step 1500/3000 loss 2.043 ckpt {"code": 3.511, "en": 3.0423, "ha": 3.0004, "ig": 4.512, "yo": 2.7311} (140s)
+  [moirai s0] step 1875/3000 loss 1.969 ckpt {"code": 3.1702, "en": 2.8374, "ha": 2.8705, "ig": 4.5045, "yo": 2.6034} (178s)
+  [moirai s0] step 2250/3000 loss 1.711 ckpt {"code": 3.0484, "en": 2.7389, "ha": 2.7781, "ig": 4.4372, "yo": 2.5} (213s)
+  [moirai s0] step 2625/3000 loss 1.648 ckpt {"code": 2.9333, "en": 2.6886, "ha": 2.7331, "ig": 4.4336, "yo": 2.4762} (253s)
+  [moirai s0] step 2999/3000 loss 1.773 ckpt {"code": 2.7467, "en": 2.6141, "ha": 2.6508, "ig": 4.4821, "yo": 2.4375} (290s)
+  -> {"code": 2.7537, "en": 2.6191, "ha": 2.6312, "ig": 4.4881, "yo": 2.4161} bpp 4.97
+=== train moirai seed 1 ===
+  [moirai s1] step 0/3000 loss 5.638 ckpt {"code": 7.2646, "en": 6.5904, "ha": 6.3319, "ig": 6.6958, "yo": 6.9024} (1s)
+  [moirai s1] step 375/3000 loss 2.364 ckpt {"code": 4.4042, "en": 3.7191, "ha": 3.4436, "ig": 4.6353, "yo": 3.4202} (37s)
+  [moirai s1] step 750/3000 loss 2.355 ckpt {"code": 4.264, "en": 3.665, "ha": 3.3692, "ig": 4.586, "yo": 3.2819} (75s)
+  [moirai s1] step 1125/3000 loss 2.258 ckpt {"code": 3.957, "en": 3.3865, "ha": 3.1731, "ig": 4.5126, "yo": 2.9922} (111s)
+  [moirai s1] step 1500/3000 loss 2.043 ckpt {"code": 3.6583, "en": 3.1112, "ha": 3.0133, "ig": 4.5359, "yo": 2.7583} (150s)
+  [moirai s1] step 1875/3000 loss 1.899 ckpt {"code": 3.3389, "en": 2.916, "ha": 2.8767, "ig": 4.5301, "yo": 2.5969} (189s)
+  [moirai s1] step 2250/3000 loss 1.921 ckpt {"code": 3.1424, "en": 2.783, "ha": 2.8013, "ig": 4.511, "yo": 2.529} (228s)
+  [moirai s1] step 2625/3000 loss 1.681 ckpt {"code": 2.9938, "en": 2.6927, "ha": 2.7207, "ig": 4.5787, "yo": 2.4723} (267s)
+  [moirai s1] step 2999/3000 loss 1.595 ckpt {"code": 2.8775, "en": 2.6405, "ha": 2.6475, "ig": 4.5418, "yo": 2.4333} (304s)
+  -> {"code": 2.8851, "en": 2.641, "ha": 2.6312, "ig": 4.5443, "yo": 2.4165} bpp 5.39
+wrote /Users/johnsondaniel/Documents/maximoai-models/research/prometheus/results/main.json
