@@ -8,6 +8,7 @@ authors:
   - family-names: "Johnson"
     given-names: "Daniel Jonah"
     affiliation: "Maximo AI Research, Maximo AI Ltd, Lagos, Nigeria"
+    orcid: "https://orcid.org/0009-0001-3020-1941"
 abstract: >-
   DELPHI-0 audits 17 tokenizers on the same 1,012 FLORES-200 sentences in all 56
   African languages in FLORES-200 and in English, including the cost of tone marks
@@ -35,6 +36,7 @@ preferred-citation:
     - family-names: "Johnson"
       given-names: "Daniel Jonah"
       affiliation: "Maximo AI Research, Maximo AI Ltd, Lagos, Nigeria"
+      orcid: "https://orcid.org/0009-0001-3020-1941"
   institution:
     name: "Maximo AI Ltd"
   year: 2026
