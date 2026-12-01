@@ -72,7 +72,7 @@ def build_delphi(out: Path, bpe_dir: Path | None) -> Path:
         for v in (8192, 32768):
             shutil.copy(bpe_dir / f"bpe_{v}.json", d / "tokenizers" / f"prometheus_bpe_{v}.json")
     shutil.copy(ROOT / "cards" / "delphi-0.md", d / "README.md")
-    assert len(prem) == 17 * 57, len(prem)
+    assert len(prem) == len(D["tokenizers"]) * len(D["languages"]), len(prem)
     return d
 
 

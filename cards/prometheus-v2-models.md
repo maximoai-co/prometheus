@@ -32,6 +32,7 @@ that every number in the paper can be checked against the weights: loss,
 compression, and where MOIRAI's router cuts text. They are not assistants and
 are not tuned to follow instructions.
 
+[DELPHI live leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) ·
 [Paper](https://github.com/maximoai-co/prometheus/blob/main/paper/prometheus_v2.pdf) ·
 [code](https://github.com/maximoai-co/prometheus) ·
 [run records](https://huggingface.co/datasets/maximoai-co/prometheus) ·

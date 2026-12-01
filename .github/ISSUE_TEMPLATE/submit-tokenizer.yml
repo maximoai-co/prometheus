@@ -1,0 +1,63 @@
+name: Submit a Tokenizer to DELPHI-0
+description: Request a new LLM or multilingual tokenizer to be audited on all 56 African languages in FLORES-200 and added to the DELPHI-0 Live Leaderboard.
+title: "[DELPHI-0] Add tokenizer: "
+labels: ["delphi-leaderboard", "tokenizer-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit any public Hugging Face repository containing a `tokenizer.json` (or a `tiktoken` encoding name).
+        Token counting runs on CPU using the pinned FLORES-200 devtest protocol (`scripts/add_tokenizer.py`) — no GPU or model weights needed.
+
+  - type: input
+    id: name
+    attributes:
+      label: Model / Tokenizer Display Name
+      description: How the entry should appear on the leaderboard.
+      placeholder: "e.g., Llama 4.5, Qwen 4, Claude 4, AfriTok-32k"
+    validations:
+      required: true
+
+  - type: input
+    id: family
+    attributes:
+      label: Developer / Organization
+      placeholder: "e.g., Meta, OpenAI, Google, Alibaba, Masakhane"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Hugging Face Repo ID or tiktoken Encoding
+      description: Provide a public HF repo with `tokenizer.json` (preferred) or a `tiktoken` encoding name. If the official repo is gated, please note an identical public mirror if one exists.
+      placeholder: "e.g., Qwen/Qwen3.5-9B or o200k_base"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Leaderboard Group
+      options:
+        - recent_llm (General-purpose LLM)
+        - multilingual (Multilingual encoder / MT model)
+        - control (Research / trained control tokenizer)
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Release Post or Paper URL (optional)
+      placeholder: "https://..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes (optional)
+      description: Mention vocabulary size, special normalization behavior, or whether you already ran `scripts/add_tokenizer.py` locally.
+    validations:
+      required: false

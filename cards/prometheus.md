@@ -41,6 +41,7 @@ This repository holds every training record behind PROMETHEUS v2, together with
 the aggregated results, the figures and the paper. It is the evidence for each
 model claim in the paper.
 
+[DELPHI live leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) ·
 [Paper (PDF)](paper/prometheus_v2.pdf) ·
 [code](https://github.com/maximoai-co/prometheus) ·
 [DELPHI-0 benchmark](https://huggingface.co/datasets/maximoai-co/delphi-0) ·

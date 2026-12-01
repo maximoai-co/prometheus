@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>DELPHI-0 Live Leaderboard — African Language Tokenization Benchmark | Maximo AI Research</title>
+  <meta name="description" content="Living benchmark of what LLM tokenizers charge all 56 African languages in FLORES-200 in tokens, effective context, Yorùbá tone marks, and Unicode normalization.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="https://maximoai.co" target="_blank" rel="noopener noreferrer">
+        <span class="brand-mark" aria-hidden="true">D0</span>
+        <span>DELPHI-0</span>
+        <span class="brand-sub">Maximo AI Research</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="https://github.com/maximoai-co/prometheus/blob/main/paper/prometheus_v2.pdf" target="_blank" rel="noopener noreferrer">Paper (PDF)</a>
+        <a class="btn" href="https://huggingface.co/datasets/maximoai-co/delphi-0" target="_blank" rel="noopener noreferrer">Dataset</a>
+        <a class="btn" href="https://github.com/maximoai-co/prometheus" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-primary" href="https://github.com/maximoai-co/prometheus/issues/new?template=submit-tokenizer.yml" target="_blank" rel="noopener noreferrer">Submit a Tokenizer</a>
+        <label class="sr-only" for="theme-select">Color theme</label>
+        <select id="theme-select" class="theme-select" aria-label="Color theme">
+          <option value="system">Theme: System</option>
+          <option value="light">Theme: Light</option>
+          <option value="dark">Theme: Dark</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <p class="kicker"><span class="live-dot" aria-hidden="true"></span>Living Benchmark · PROMETHEUS v2</p>
+      <h1>What African Languages Pay for Tokenization</h1>
+      <p class="hero-lede">
+        Every tokenizer below is audited on the exact same <strong>1,012 parallel FLORES-200 sentences</strong> in all
+        <strong>56 African languages</strong> and English. Tokens set API price, latency, and effective context window — and writing Yorùbá with its tone marks costs extra on almost every model.
+      </p>
+      <div class="meta-strip" id="meta-strip">
+        <span><strong id="meta-tok-count">17</strong> tokenizers audited</span>
+        <span><strong>56</strong> African languages + English</span>
+        <span><strong>1,012</strong> parallel sentences (NFC)</span>
+        <span>Updated <strong id="meta-updated">2026-12-01</strong></span>
+        <span><a href="https://github.com/maximoai-co/prometheus/blob/main/CHECKS.md" target="_blank" rel="noopener noreferrer">113/113 claims verified</a></span>
+      </div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Key benchmark findings">
+      <div class="kpi">
+        <div class="kpi-val is-accent" id="kpi-o200k">1.82×</div>
+        <div class="kpi-label">GPT-4o median African premium</div>
+        <div class="kpi-sub" id="kpi-llm-range">Best of 12 recent LLMs (others up to 2.21×)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val is-danger" id="kpi-worst">10.21×</div>
+        <div class="kpi-label">Peak penalty (Tifinagh script)</div>
+        <div class="kpi-sub" id="kpi-over2x">18 of 56 African languages exceed 2× under o200k</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val is-warn" id="kpi-tone">1.22–1.45×</div>
+        <div class="kpi-label">Yorùbá tone-mark tax</div>
+        <div class="kpi-sub" id="kpi-nfd">Writing tones costs extra; NFD Unicode up to 2.10×</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val is-danger" id="kpi-del">~17%</div>
+        <div class="kpi-label">Yorùbá tone marks silently deleted</div>
+        <div class="kpi-sub">By XLM-R &amp; NLLB-200 on NFD text (27.6% of FLORES is non-NFC)</div>
+      </div>
+    </section>
+
+    <main class="tabs-wrap">
+      <div id="main-tablist" class="tablist scroller" role="tablist" focusgroup="tablist nomemory" aria-label="DELPHI benchmark views">
+        <button type="button" role="tab" id="tab-leaderboard" aria-selected="true" focusgroupstart>Tokenizer Leaderboard</button>
+        <button type="button" role="tab" id="tab-languages" aria-selected="false">Explore by Language (56)</button>
+        <button type="button" role="tab" id="tab-unicode" aria-selected="false">Tone Marks &amp; Unicode Tax</button>
+        <button type="button" role="tab" id="tab-submit" aria-selected="false">Submit &amp; Protocol</button>
+      </div>
+
+      <div id="sort-status" role="status" class="sr-only"></div>
+
+      <!-- TAB 1: Tokenizer Leaderboard -->
+      <section role="tabpanel" aria-labelledby="tab-leaderboard" id="panel-leaderboard">
+        <div class="panel-inner">
+          <div class="toolbar">
+            <div class="chip-row" role="group" aria-label="Filter tokenizer category">
+              <button type="button" class="chip" data-cat="all" aria-pressed="true">All (17)</button>
+              <button type="button" class="chip" data-cat="recent_llm" aria-pressed="false">Recent LLMs (12)</button>
+              <button type="button" class="chip" data-cat="multilingual" aria-pressed="false">Multilingual (3)</button>
+              <button type="button" class="chip" data-cat="control" aria-pressed="false">Trained Controls (2)</button>
+            </div>
+            <div class="lang-row">
+              <label class="sr-only" for="tok-search">Filter tokenizers</label>
+              <input id="tok-search" class="input search-box" type="search" placeholder="Filter tokenizer or lab…">
+              <a class="btn" href="data.json" download="delphi0-leaderboard.json">JSON</a>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div tabindex="0" role="region" aria-labelledby="lb-caption" class="table-wrapper">
+              <table id="lb-table" class="data-table">
+                <caption id="lb-caption">DELPHI-0 Tokenizer Leaderboard — lower ratio means fairer parity with English (1.00× = parity). Click any column header to sort.</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-type="string">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Tokenizer
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" data-type="string">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Group
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number" aria-sort="ascending">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Median vs EN
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Mean vs EN
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Worst Lang
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        &gt;2× Langs
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Yorùbá Tone Tax
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        Yorùbá NFD Tax
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        NFD Tones Kept
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lb-table" command="--sort" aria-description="Sortable">
+                        EN Tokens
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="lb-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Note on shared vocabularies &amp; baselines:</strong>
+            <span>
+              <strong>Llama 3</strong> and <strong>SmolLM3</strong> produce identical token counts across all 57 languages, and <strong>Gemma 3</strong> and <strong>Gemma 4</strong> differ by a single token on Zulu.
+              Because premiums divide by each tokenizer's own English count, check <strong>EN Tokens</strong> alongside ratios — a tokenizer that is expensive on English looks artificially closer to 1.00×.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Explore by Language -->
+      <section role="tabpanel" aria-labelledby="tab-languages" id="panel-languages" hidden="until-found">
+        <div class="panel-inner">
+          <div class="card lang-controls">
+            <div class="lang-row">
+              <label for="script-filter">
+                Script
+                <select id="script-filter" class="select">
+                  <option value="all">All scripts (56)</option>
+                  <option value="Latn">Latin (48)</option>
+                  <option value="Arab">Arabic (4)</option>
+                  <option value="Ethi">Ethiopic / Ge'ez (2)</option>
+                  <option value="Tfng">Tifinagh (2)</option>
+                </select>
+              </label>
+              <label for="lang-select">
+                African language
+                <select id="lang-select" class="select"></select>
+              </label>
+              <label for="api-price">
+                Ref. English API price ($/1M tok)
+                <input id="api-price" class="input mono" type="number" min="0" step="0.1" value="2.50" style="inline-size: 92px;">
+              </label>
+            </div>
+            <div class="chip-row" id="quick-langs" role="group" aria-label="Quick-select African languages"></div>
+          </div>
+
+          <div class="lang-summary" id="lang-summary" aria-label="Selected language summary"></div>
+
+          <div class="table-card">
+            <div tabindex="0" role="region" aria-labelledby="lang-caption" class="table-wrapper">
+              <table id="lang-table" class="data-table">
+                <caption id="lang-caption">Per-language comparison across all audited tokenizers (1,012 parallel FLORES-200 sentences).</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-type="string">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Tokenizer
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" data-type="string">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Group
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number" aria-sort="ascending">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Premium vs EN
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Effective 128K Window
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Effective API Cost
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Bytes / Token
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Non-ASCII Split
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="lang-table" command="--sort" aria-description="Sortable">
+                        Total Tokens
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="lang-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+          <p class="hero-lede" style="font-size: 0.82rem;">
+            Effective API Cost multiplies your reference English $/1M-token price by each tokenizer's measured DELPHI-0 token premium on this language (same semantic content).
+          </p>
+        </div>
+      </section>
+
+      <!-- TAB 3: Tone Marks & Unicode Tax -->
+      <section role="tabpanel" aria-labelledby="tab-unicode" id="panel-unicode" hidden="until-found">
+        <div class="panel-inner">
+          <div class="callout is-danger">
+            <strong>Writing Yorùbá correctly costs up to 45% more — and two multilingual tokenizers silently erase tone marks.</strong>
+            <span>
+              In Yorùbá, tone marks distinguish words (e.g. <em>igbá</em> calabash, <em>ìgbà</em> time, <em>igba</em> 200). Stripping tones saves 22%–45% of tokens on every tokenizer except BLOOM (4%). On decomposed Unicode (NFD), token counts jump up to 2.10× NFC, and <strong>XLM-R</strong> (82.6% kept; 813/1,012 sentences damaged) and <strong>NLLB-200</strong> (83.0% kept; 812/1,012 sentences damaged) silently strip combining marks during normalization.
+            </span>
+          </div>
+
+          <div class="toolbar">
+            <div class="chip-row" role="group" aria-label="Select orthography language">
+              <button type="button" class="chip" data-ortho="yor_Latn" aria-pressed="true">Yorùbá (yor_Latn)</button>
+              <button type="button" class="chip" data-ortho="ibo_Latn" aria-pressed="false">Igbo (ibo_Latn)</button>
+              <button type="button" class="chip" data-ortho="hau_Latn" aria-pressed="false">Hausa (hau_Latn)</button>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div tabindex="0" role="region" aria-labelledby="ortho-caption" class="table-wrapper">
+              <table id="ortho-table" class="data-table is-compact">
+                <caption id="ortho-caption">Orthography &amp; Unicode normalization audit on Yorùbá (1,012 FLORES-200 sentences).</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-type="string">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        Tokenizer
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        NFC Tokens
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number" aria-sort="descending">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        Tone Tax (NFC / No-Tone)
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        NFD / NFC Ratio
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        ASCII / NFC Ratio
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        Tones Kept (NFC)
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                    <th scope="col" class="num" data-type="number">
+                      <button type="button" commandfor="ortho-table" command="--sort" aria-description="Sortable">
+                        Tones Kept (NFD)
+                        <svg class="sort-icon" aria-hidden="true" viewBox="0 0 12 12" fill="currentColor"><path d="M6 2.2 10.2 8H1.8L6 2.2Z"/></svg>
+                      </button>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="ortho-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div tabindex="0" role="region" aria-labelledby="prev-caption" class="table-wrapper">
+              <table id="prev-table" class="data-table is-compact">
+                <caption id="prev-caption">Non-NFC Unicode prevalence in real corpora (why decomposed-form penalties happen in production)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Corpus split</th>
+                    <th scope="col" class="num">Lines</th>
+                    <th scope="col" class="num">Lines not in NFC</th>
+                    <th scope="col" class="num">Lines with tone marks</th>
+                    <th scope="col" class="num">Toned lines not in NFC</th>
+                  </tr>
+                </thead>
+                <tbody id="prev-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: Submit & Protocol -->
+      <section role="tabpanel" aria-labelledby="tab-submit" id="panel-submit" hidden="until-found">
+        <div class="panel-inner">
+          <div class="two-col">
+            <article class="card">
+              <h2>Submit a new tokenizer</h2>
+              <p>
+                Whenever a lab releases a new model or vocabulary, submit its Hugging Face repo (any repo with a <code>tokenizer.json</code>) or <code>tiktoken</code> encoding. Token counting runs on CPU in under a minute — no GPU required.
+              </p>
+              <p>
+                <a class="btn btn-primary" href="https://github.com/maximoai-co/prometheus/issues/new?template=submit-tokenizer.yml" target="_blank" rel="noopener noreferrer">Open Tokenizer Submission Form ↗</a>
+              </p>
+              <p style="margin-block-start: 0.9rem;">Or run the exact pinned protocol locally and open a pull request:</p>
+              <pre class="code-block">git clone https://github.com/maximoai-co/prometheus.git
+cd prometheus &amp;&amp; pip install -r requirements.txt
+python scripts/build_data.py --raw ./raw --out ./data --fetch
+python scripts/add_tokenizer.py \
+  --name "Model Name" \
+  --family "Organization" \
+  --hf "org/model-repo" \
+  --category recent_llm \
+  --data ./data</pre>
+            </article>
+
+            <article class="card">
+              <h2>Measurement protocol</h2>
+              <p><strong>Parallel text:</strong> FLORES-200 <code>devtest</code> (CC BY-SA 4.0), all 1,012 sentences translated from the same English source into all 56 African languages in FLORES-200.</p>
+              <p><strong>Normalization:</strong> Main premiums normalize input to Unicode NFC before tokenization. Orthography audits explicitly measure NFC, NFD, tone-stripped, and ASCII-folded variants, plus encode→decode round-trip preservation of combining tone marks and under-dots.</p>
+              <p><strong>Token counts:</strong> Special tokens excluded (<code>add_special_tokens=False</code> / <code>encode_ordinary_batch</code>). Raw token counts are published alongside every ratio so high-English-cost tokenizers cannot hide behind ratios.</p>
+              <p><strong>Verification:</strong> <a href="https://github.com/maximoai-co/prometheus/blob/main/CHECKS.md" target="_blank" rel="noopener noreferrer">CHECKS.md</a> recomputes all 113 headline numbers from the raw result files, and <a href="https://github.com/maximoai-co/prometheus/blob/main/ERRATA.md" target="_blank" rel="noopener noreferrer">ERRATA.md</a> documents every correction made since PROMETHEUS v1.</p>
+            </article>
+          </div>
+
+          <article class="card">
+            <h3>Cite DELPHI-0 / PROMETHEUS v2</h3>
+            <pre class="code-block">@misc{johnson2026prometheus,
+  title       = {{PROMETHEUS}: What African Languages Pay for Tokenization, and What Learning to Cut Bytes Changes},
+  author      = {Johnson, Daniel Jonah},
+  year        = {2026},
+  month       = dec,
+  institution = {Maximo AI Research, Maximo AI Ltd, Lagos, Nigeria},
+  orcid       = {https://orcid.org/0009-0001-3020-1941},
+  url         = {https://github.com/maximoai-co/prometheus}
+}</pre>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span><strong>Maximo AI Research</strong> · Lagos, Nigeria · Data &amp; benchmark CC BY 4.0 · Code MIT</span>
+      <nav class="footer-links" aria-label="Research links">
+        <a href="https://maximoai.co" target="_blank" rel="noopener noreferrer">maximoai.co</a>
+        <a href="https://github.com/maximoai-co/prometheus" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://huggingface.co/datasets/maximoai-co/delphi-0" target="_blank" rel="noopener noreferrer">DELPHI-0 Dataset</a>
+        <a href="https://huggingface.co/maximoai-co/prometheus-v2-models" target="_blank" rel="noopener noreferrer">42 Checkpoints</a>
+        <a href="https://github.com/maximoai-co/prometheus/blob/main/ERRATA.md" target="_blank" rel="noopener noreferrer">v1 Errata</a>
+        <a href="https://orcid.org/0009-0001-3020-1941" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </nav>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

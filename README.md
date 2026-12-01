@@ -4,7 +4,7 @@
 
 Daniel Jonah Johnson · Maximo AI Research, Maximo AI Ltd, Lagos · 3 December 2026
 
-[Paper (PDF)](paper/prometheus_v2.pdf) · [Report](report.html) · [Every number, checked](CHECKS.md) · [v1 errata](ERRATA.md) · [Hugging Face](https://huggingface.co/maximoai-co)
+[DELPHI Live Leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) · [Paper (PDF)](paper/prometheus_v2.pdf) · [Report](report.html) · [Every number, checked](CHECKS.md) · [v1 errata](ERRATA.md) · [Hugging Face](https://huggingface.co/maximoai-co)
 
 ---
 
@@ -64,6 +64,20 @@ the limits: scale, a one-stage design, Transformer rather than Mamba-2 layers,
 and translated test text. The next experiment is the same comparison at the
 scale where H-Net reports its gains.
 
+## DELPHI-0 Live Leaderboard (living benchmark)
+
+DELPHI-0 is maintained as a living public benchmark:
+
+- **Interactive leaderboard:** [huggingface.co/spaces/maximoai-co/delphi-leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) — compare all audited tokenizers across all 56 African languages, inspect Yorùbá/Igbo/Hausa tone-mark and Unicode NFD taxes, and estimate effective 128K context shrinkage.
+- **Markdown table:** [LEADERBOARD.md](LEADERBOARD.md)
+- **Submit a new tokenizer:** [open a tokenizer submission issue](https://github.com/maximoai-co/prometheus/issues/new?template=submit-tokenizer.yml) whenever a lab ships a new model, or run `scripts/add_tokenizer.py` locally and open a PR:
+
+```bash
+python scripts/add_tokenizer.py \
+  --name "Model Name" --family "Organization" --hf "org/model-repo" \
+  --category recent_llm --data <processed>
+```
+
 ## Check it yourself
 
 [CHECKS.md](CHECKS.md) lists every headline number in the paper with the
@@ -81,7 +95,8 @@ python scripts/check_claims.py          # 113 of 113 claims match the result fil
 | `paper/prometheus_v2.md`, `paper/prometheus_v2.pdf` | the paper; `paper/arxiv/` holds the LaTeX source |
 | `report.html` | the same paper as a web page |
 | `prometheus/` | data pipeline, models (BYTE, BPE, MOIRAI, MOIRAI-U), training and evaluation |
-| `scripts/` | DELPHI-0 audit, Unicode study, Modal training grid, analysis, paper builds, claim checks |
+| `LEADERBOARD.md`, `leaderboard/` | live DELPHI-0 leaderboard table and static Hugging Face Space (`maximoai-co/delphi-leaderboard`) |
+| `scripts/` | DELPHI-0 audit, `add_tokenizer.py`, `build_leaderboard.py`, Unicode study, Modal training grid, analysis, paper builds, claim checks |
 | `tests/` | causality of every model; BPE tokens cover exactly the bytes the byte models see |
 | `results/runs/` | one JSON record per training run: configuration, parameters, FLOPs, learning curve, final evaluations |
 | `results/summary.json`, `results/tables.md` | aggregates behind every table and figure |

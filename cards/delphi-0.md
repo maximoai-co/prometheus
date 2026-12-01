@@ -94,6 +94,8 @@ measures the cost on identical meaning: the FLORES-200 devtest sentences
 translated from the same English source.
 
 Part of **PROMETHEUS v2** (Maximo AI Research, 3 December 2026):
+[live leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) ·
+[submit a tokenizer](https://github.com/maximoai-co/prometheus/issues/new?template=submit-tokenizer.yml) ·
 [paper](https://github.com/maximoai-co/prometheus/blob/main/paper/prometheus_v2.pdf) ·
 [code](https://github.com/maximoai-co/prometheus) ·
 [run records](https://huggingface.co/datasets/maximoai-co/prometheus) ·

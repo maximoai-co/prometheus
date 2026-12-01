@@ -58,8 +58,9 @@ sentence costs, and so how much it costs to run.
 
 | | |
 |---|---|
+| 🏆 DELPHI live leaderboard | [maximoai-co/delphi-leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard): interactive benchmark + public tokenizer submissions |
 | 📄 Paper | [prometheus_v2.pdf](https://github.com/maximoai-co/prometheus/blob/main/paper/prometheus_v2.pdf) |
-| 🔮 DELPHI-0 benchmark | [maximoai-co/delphi-0](https://huggingface.co/datasets/maximoai-co/delphi-0): 17 tokenizers × 57 languages |
+| 🔮 DELPHI-0 dataset | [maximoai-co/delphi-0](https://huggingface.co/datasets/maximoai-co/delphi-0): 17 tokenizers × 57 languages |
 | 📊 Run records | [maximoai-co/prometheus](https://huggingface.co/datasets/maximoai-co/prometheus): 42 training runs |
 | 🧠 Checkpoints | [maximoai-co/prometheus-v2-models](https://huggingface.co/maximoai-co/prometheus-v2-models): all 42 models |
 | 💻 Code | [github.com/maximoai-co/prometheus](https://github.com/maximoai-co/prometheus) |
