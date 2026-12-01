@@ -364,9 +364,21 @@ a:hover {
 /* Headline stat cards */
 .kpi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 0.85rem;
-  margin-block-end: 1.65rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-block-end: 1.5rem;
+}
+
+@media (max-width: 740px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 460px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .kpi {
@@ -414,6 +426,11 @@ a:hover {
 /* Accessible Tabs (modern-web-guidance: tabs) */
 .tabs-wrap {
   display: grid;
+  min-inline-size: 0;
+}
+
+.tabs-wrap > * {
+  min-inline-size: 0;
 }
 
 .tablist {
@@ -504,6 +521,11 @@ a:hover {
 .panel-inner {
   display: grid;
   gap: 1.15rem;
+  min-inline-size: 0;
+}
+
+.panel-inner > * {
+  min-inline-size: 0;
 }
 
 /* Controls & filter toolbar */
@@ -572,6 +594,7 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.15rem 1.25rem;
+  min-inline-size: 0;
 }
 
 .card h2,
@@ -603,6 +626,7 @@ a:hover {
   overflow: auto;
   max-inline-size: 100%;
   max-block-size: min(680px, 76vh);
+  scroll-padding-inline-start: 230px;
   container-type: inline-size;
   scrollbar-color: var(--scroll-thumb) var(--scroll-track);
 }
@@ -626,24 +650,26 @@ a:hover {
 
 table.data-table {
   inline-size: 100%;
-  min-inline-size: 860px;
+  min-inline-size: 820px;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.875rem;
+  font-size: 0.855rem;
 }
 
 table.data-table.is-compact {
-  min-inline-size: 700px;
+  min-inline-size: 560px;
 }
 
 table.data-table caption {
   text-align: start;
   padding: 0.85rem 1rem 0.65rem;
   font-weight: 600;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   color: var(--muted);
   border-block-end: 1px solid var(--border);
   background: var(--surface);
+  position: sticky;
+  inset-inline-start: 0;
 }
 
 table.data-table thead {
@@ -748,7 +774,10 @@ table.data-table tbody th {
   z-index: 1;
   text-align: start;
   font-weight: 600;
+  max-inline-size: 220px;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 table.data-table tbody tr:hover th,
@@ -772,13 +801,17 @@ table.data-table td.num {
   display: block;
   font-weight: 650;
   color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .tok-sub {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 400;
   color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Badges & inline bar */
@@ -952,8 +985,13 @@ pre.code-block {
 
 .two-col {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 1rem;
+  min-inline-size: 0;
+}
+
+.two-col > * {
+  min-inline-size: 0;
 }
 
 .footer {
