@@ -146,7 +146,7 @@ def build() -> dict:
                 "category": cat,
                 "category_label": CATEGORY_LABELS[cat],
                 "origin": entry["origin"],
-                "added_date": entry.get("added_date", "2026-12-03"),
+                "added_date": entry.get("added_date", "2026-12-01"),
                 "equivalence_note": eq_notes.get(name, ""),
                 "summary": {
                     "median_premium": round(s["median_premium"], 4),
@@ -170,6 +170,10 @@ def build() -> dict:
                     "hausa_nfd_vs_nfc": round(ha_nfd_vs_nfc, 4) if ha_nfd_vs_nfc is not None else None,
                     "yoruba_tone_marks_kept_nfc": round(s["yoruba_tone_marks_kept_nfc"], 4),
                     "yoruba_tone_marks_kept_nfd": round(s["yoruba_tone_marks_kept_nfd"], 4),
+                    "nfd_drops_tones": bool(s["yoruba_tone_marks_kept_nfd"] < 0.99),
+                    "nfd_cheaper_because_drops_tones": bool(
+                        yo_nfd_vs_nfc is not None and yo_nfd_vs_nfc < 1.0 and s["yoruba_tone_marks_kept_nfd"] < 0.99
+                    ),
                     "yoruba_exact_roundtrip_nfc": round(rt["yor_Latn"]["nfc"]["exact_roundtrip"], 4)
                     if "yor_Latn" in rt
                     else None,
@@ -232,6 +236,9 @@ def build() -> dict:
         (r["summary"]["yoruba_nfd_vs_nfc"] or 0.0) for r in tok_rows
     )
 
+    tone_examples_path = RESULTS / "tone_examples.json"
+    tone_examples = json.loads(tone_examples_path.read_text(encoding="utf-8")) if tone_examples_path.exists() else None
+
     payload = {
         "meta": {
             "benchmark": "DELPHI-0",
@@ -268,6 +275,7 @@ def build() -> dict:
         "languages": languages,
         "tokenizers": tok_rows,
         "unicode_forms": unicode_forms,
+        "tone_examples": tone_examples,
     }
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)

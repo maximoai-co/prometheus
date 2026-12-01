@@ -1,0 +1,1426 @@
+{
+ "words": [
+  {
+   "id": "hoe",
+   "word": "ọkọ́",
+   "gloss": "hoe"
+  },
+  {
+   "id": "vehicle",
+   "word": "ọkọ̀",
+   "gloss": "vehicle"
+  },
+  {
+   "id": "husband",
+   "word": "ọkọ",
+   "gloss": "husband"
+  },
+  {
+   "id": "stripped",
+   "word": "oko",
+   "gloss": "tones & dots stripped"
+  }
+ ],
+ "tokenizers": [
+  {
+   "name": "GPT-4o / o-series (o200k)",
+   "nfc": {
+    "hoe": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "hex": null,
+       "bytes": 3
+      },
+      {
+       "text": "kọ",
+       "hex": null,
+       "bytes": 4
+      },
+      {
+       "text": "́",
+       "hex": null,
+       "bytes": 2
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "hex": null,
+       "bytes": 3
+      },
+      {
+       "text": "kọ",
+       "hex": null,
+       "bytes": 4
+      },
+      {
+       "text": "̀",
+       "hex": null,
+       "bytes": 2
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọ",
+       "hex": null,
+       "bytes": 3
+      },
+      {
+       "text": "kọ",
+       "hex": null,
+       "bytes": 4
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "hex": null,
+       "bytes": 3
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "hex": null,
+       "bytes": 1
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "ko",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "́",
+       "hex": null,
+       "bytes": 2
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "hex": null,
+       "bytes": 1
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "ko",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "̀",
+       "hex": null,
+       "bytes": 2
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "o",
+       "hex": null,
+       "bytes": 1
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "ko",
+       "hex": null,
+       "bytes": 2
+      },
+      {
+       "text": "̣",
+       "hex": null,
+       "bytes": 2
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "hex": null,
+       "bytes": 3
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "Llama 4",
+   "nfc": {
+    "hoe": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "Gemma 4",
+   "nfc": {
+    "hoe": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "́",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "̀",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "́",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "̀",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "̣",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "Qwen3.5",
+   "nfc": {
+    "hoe": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "BLOOM",
+   "nfc": {
+    "hoe": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ́",
+       "raw": "ká»įÌģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ̀",
+       "raw": "ká»įÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ",
+       "raw": "ká»į",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": "̣",
+       "raw": "Ì£",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "XLM-R",
+   "nfc": {
+    "hoe": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "́",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 5,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "̀",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "▁oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "vehicle": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "husband": {
+     "count": 4,
+     "pieces": [
+      {
+       "text": "▁",
+       "raw": "▁",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      },
+      {
+       "text": "k",
+       "raw": "k",
+       "byte_split": false
+      },
+      {
+       "text": "ọ",
+       "raw": "ọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "▁oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "NLLB-200",
+   "nfc": {
+    "hoe": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "́",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "̀",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "▁oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "vehicle": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "husband": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "ọkọ",
+       "raw": "▁ọkọ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "▁oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  },
+  {
+   "name": "PROMETHEUS-BPE 8k (ours)",
+   "nfc": {
+    "hoe": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ",
+       "raw": "ká»į",
+       "byte_split": false
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 3,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ",
+       "raw": "ká»į",
+       "byte_split": false
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 2,
+     "pieces": [
+      {
+       "text": "ọ",
+       "raw": "á»į",
+       "byte_split": false
+      },
+      {
+       "text": "kọ",
+       "raw": "ká»į",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   },
+   "nfd": {
+    "hoe": {
+     "count": 7,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      },
+      {
+       "text": "́",
+       "raw": "Ìģ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ́"
+    },
+    "vehicle": {
+     "count": 7,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      },
+      {
+       "text": "̀",
+       "raw": "ÌĢ",
+       "byte_split": false
+      }
+     ],
+     "decoded": "ọkọ̀"
+    },
+    "husband": {
+     "count": 6,
+     "pieces": [
+      {
+       "text": "o",
+       "raw": "o",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      },
+      {
+       "text": "ko",
+       "raw": "ko",
+       "byte_split": false
+      },
+      {
+       "text": null,
+       "raw": "Ì",
+       "byte_split": true
+      },
+      {
+       "text": null,
+       "raw": "£",
+       "byte_split": true
+      }
+     ],
+     "decoded": "ọkọ"
+    },
+    "stripped": {
+     "count": 1,
+     "pieces": [
+      {
+       "text": "oko",
+       "raw": "oko",
+       "byte_split": false
+      }
+     ],
+     "decoded": "oko"
+    }
+   }
+  }
+ ]
+}
