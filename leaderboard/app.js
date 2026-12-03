@@ -1,7 +1,7 @@
 import { iconSvg } from "./icons.js";
 
-// Single constant for the paper link (switches to arXiv on Thursday 3 December)
-const PAPER_URL = "https://github.com/maximoai-co/prometheus/blob/main/paper/prometheus_v2.pdf";
+// Single constant for the paper link (permanent Zenodo DOI; switches to arXiv once cs.CL endorsement clears)
+const PAPER_URL = "https://doi.org/10.5281/zenodo.24750495";
 
 const fmtInt = new Intl.NumberFormat("en-US");
 const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });

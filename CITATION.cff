@@ -16,7 +16,9 @@ abstract: >-
   language models trained on identical bytes at three sizes and three seeds test
   whether learning where to cut text changes what African languages pay.
 license: MIT
+doi: "10.5281/zenodo.24750495"
 repository-code: "https://github.com/maximoai-co/prometheus"
+url: "https://doi.org/10.5281/zenodo.24750495"
 keywords:
   - tokenization
   - tokenization premium
@@ -41,4 +43,5 @@ preferred-citation:
     name: "Maximo AI Ltd"
   year: 2026
   month: 12
-  url: "https://github.com/maximoai-co/prometheus"
+  doi: "10.5281/zenodo.24750495"
+  url: "https://doi.org/10.5281/zenodo.24750495"

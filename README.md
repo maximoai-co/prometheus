@@ -4,7 +4,7 @@
 
 Daniel Jonah Johnson · Maximo AI Research, Maximo AI Ltd, Lagos · 3 December 2026
 
-[DELPHI Live Leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) · [Paper (PDF)](paper/prometheus_v2.pdf) · [Report](report.html) · [Every number, checked](CHECKS.md) · [v1 errata](ERRATA.md) · [Hugging Face](https://huggingface.co/maximoai-co)
+[DELPHI Live Leaderboard](https://huggingface.co/spaces/maximoai-co/delphi-leaderboard) · [Paper (Zenodo DOI)](https://doi.org/10.5281/zenodo.24750495) · [PDF](paper/prometheus_v2.pdf) · [Announcement](https://maximoai.co/news/prometheus-v2-what-african-languages-pay-for-tokenization) · [Every number, checked](CHECKS.md) · [v1 errata](ERRATA.md) · [Hugging Face](https://huggingface.co/maximoai-co)
 
 ---
 
