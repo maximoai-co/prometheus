@@ -23,3 +23,19 @@ The program, its names (PROMETHEUS, MOIRAI, ANAMNESIS, LETHE GAP, DELPHI) and
 the question it asks: does learning where to cut text change what African
 languages pay, and what models learn from them? v1 asked it; v2 is built to
 answer it.
+
+## PROMETHEUS v2: bibliography metadata corrections (20 December 2026)
+
+An audit of all 23 references against the live arXiv API and ACL Anthology found
+author-name and subtitle metadata errors in five entries (all cited papers and
+arXiv identifiers exist; no experimental numbers or findings changed):
+
+- **arXiv:2509.05486**: corrected author list to *Jessica M. Lundin, Ada Zhang,
+  Nihal Karim, Hamza Louzan, Victor Wei, David Adelani, and Cody Carroll*,
+  exact title to *The Token Tax: Systematic Bias in Multilingual Tokenization*,
+  and venue to *AfricaNLP 2026*.
+- **arXiv:2611.13441**: corrected author name to *Paulo Camara*.
+- **arXiv:2605.01188**: removed an erroneous subtitle; exact title is *Compute
+  Optimal Tokenization* (*TMLR*, 2026), with full 9-author list.
+- **arXiv:2606.24460**: expanded author name to *Olaoye Anthony Somide*.
+- **arXiv:2406.03368 (IrokoBench)**: updated venue to *NAACL 2025*.

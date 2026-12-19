@@ -846,23 +846,23 @@ reports its gains is the next experiment, and it is the one we intend to run.
 ## References
 
 - Adelani, D. I., et al. (2021). MasakhaNER: Named entity recognition for African languages. *TACL*. arXiv:2103.11811.
-- Adelani, D. I., et al. (2024). IrokoBench: A new benchmark for African languages in the age of large language models. arXiv:2406.03368.
+- Adelani, D. I., et al. (2025). IrokoBench: A new benchmark for African languages in the age of large language models. *NAACL*. arXiv:2406.03368.
 - Ahia, O., Kumar, S., Gonen, H., Kasai, J., Mortensen, D. R., Smith, N. A., & Tsvetkov, Y. (2023). Do all languages cost the same? Tokenization in the era of commercial language models. *EMNLP*. arXiv:2305.13707.
 - Brandfonbrener, D., Anand, N., Vyas, N., Malach, E., & Kakade, S. (2025). Loss-to-loss prediction: Scaling laws for all datasets. *TMLR*. arXiv:2411.12925.
-- Câmara (2026). Inherited weights: Measuring the tokenization premium and the sovereignty cost of language models for the Global South. arXiv:2611.13441.
+- Camara, P. (2026). Inherited weights: Measuring the tokenization premium and the sovereignty cost of language models for the Global South. arXiv:2611.13441.
 - Cartesia Research (2026a). From tokens to bytes I: Scaling hierarchical networks. Technical blog, 28 October 2026.
 - Cartesia Research (2026b). From tokens to bytes II: Learning from raw data. Technical blog, 28 October 2026.
 - Clark, J. H., Garrette, D., Turc, I., & Wieting, J. (2022). CANINE: Pre-training an efficient tokenization-free encoder for language representation. *TACL*. arXiv:2103.06874.
 - Hwang, S., Wang, B., & Gu, A. (2026). Dynamic chunking for end-to-end hierarchical sequence modeling. *ICLR*. arXiv:2507.07955.
-- Limisiewicz, T., et al. (2026). Compute optimal tokenization: Scaling laws for data compression in language models. arXiv:2605.01188.
-- Lundin, et al. (2025). The token tax: Token fertility and downstream accuracy in multilingual language models. arXiv:2509.05486.
+- Limisiewicz, T., Pagnoni, A., Iyer, S., Lewis, M., Mehta, S., Liu, A., Li, M., Ghosh, G., & Zettlemoyer, L. (2026). Compute optimal tokenization. *TMLR*. arXiv:2605.01188.
+- Lundin, J. M., Zhang, A., Karim, N., Louzan, H., Wei, V., Adelani, D., & Carroll, C. (2026). The token tax: Systematic bias in multilingual tokenization. *AfricaNLP 2026*. arXiv:2509.05486.
 - NLLB Team (2022). No language left behind: Scaling human-centered machine translation. arXiv:2207.04672.
 - Ogueji, K., Zhu, Y., & Lin, J. (2021). Small data? No problem! Exploring the viability of pretrained multilingual language models for low-resourced languages. *MRL Workshop, EMNLP*.
 - Pagnoni, A., et al. (2025). Byte latent transformer: Patches scale better than tokens. *ACL*. arXiv:2412.09871.
 - Petrov, A., La Malfa, E., Torr, P., & Bibi, A. (2023). Language model tokenizers introduce unfairness between languages. *NeurIPS*. arXiv:2305.15425.
 - Raffel, C., et al. (2020). Exploring the limits of transfer learning with a unified text-to-text transformer. *JMLR*.
 - Slagle, K. (2024). SpaceByte: Towards deleting tokenization from large language modeling. *NeurIPS*. arXiv:2404.14408.
-- Somide (2026). The African language tax: Quantifying the cost, latency, and context penalty of tokenizing African languages in frontier LLMs. arXiv:2606.24460.
+- Somide, O. A. (2026). The African language tax: Quantifying the cost, latency, and context penalty of tokenizing African languages in frontier LLMs. arXiv:2606.24460.
 - Tay, Y., et al. (2022). Charformer: Fast character transformers via gradient-based subword tokenization. *ICLR*. arXiv:2106.12672.
 - Tonja, A. L., et al. (2024). InkubaLM: A small language model for low-resource African languages. arXiv:2408.17024.
 - Tsvetkov, A., & Kipnis, A. (2024). Information parity: Measuring and predicting the multilingual capabilities of language models. *Findings of EMNLP*.
